@@ -1,0 +1,2487 @@
+id_colegio,nombre,longitud,latitud
+1,Jardín Las Lomitas,-70.82208,-33.45567
+2,Escuela Particular Guía Estudiantil,-70.650946,-33.518343
+3,Colegio Cristiano Gandarillas,-70.755933,-33.503639
+4,Colegio Juan Bautista Duran,-70.688182,-33.574774
+5,Escuela Especial San Judas Tadeo,-70.686869,-33.578266
+6,Liceo Valle de Lluta,-70.667914,-33.584118
+7,Escuela Especial El Principito de El Bosque,-70.675562,-33.580935
+8,Escuela Básica Nueva Esperanza de El Bosque,-70.673966,-33.579842
+9,Colegio de Adultos Alfred Nobel El Bosque,-70.67316,-33.579757
+10,Escuela de Lenguaje Capullito,-70.685066,-33.574764
+11,Escuela Especial Renacer II,-70.6664,-33.579895
+12,Escuela Especial Tragaluz del Bosque,-70.67296,-33.581496
+13,Escuela de Lenguaje Niños de Jesús,-70.786311,-33.563983
+14,Colegio San Francisco Misionero,-70.786654,-33.56479
+15,Colegio de Adultos Educap,-70.778248,-33.538942
+16,Escuela Básica San Marcos Apóstol,-70.772728,-33.545132
+17,Escuela de Párvulos Carrusel de Maipú,-70.784626,-33.537336
+18,Escuela Especial Pasitos,-70.787802,-33.534791
+19,Colegio del Valle,-70.781919,-33.552393
+20,Escuela Básica El Abrazo de Maipú,-70.832697,-33.515464
+21,Escuela Especial Guenipillan-Maipú,-70.778252,-33.526145
+22,Colegio King Edwards School I,-70.782217,-33.524791
+23,Escuela Básica Las Naciones,-70.786838,-33.5218
+24,Escuela de Lenguaje Martín Pescador,-70.777892,-33.521736
+25,Escuela de Párvulos El Olimpo,-70.775612,-33.523916
+26,Escuela Especial Cepel,-70.775452,-33.518706
+27,Escuela Especial Santa Gabriela,-70.775653,-33.517945
+28,Escuela Especial Palabras Magicas,-70.779232,-33.516966
+29,Escuela Especial Belén de Maipú,-70.775656,-33.516591
+30,Escuela Básica Los Bosquinos,-70.773322,-33.528985
+31,Escuela Básica Divino Jesús,-70.765419,-33.52645
+32,Escuela Especial Luna Azul,-70.770963,-33.525874
+33,Escuela Básica El Rey,-70.769742,-33.526775
+34,Escuela Especial Ntra Sra De San Geroni,-70.763732,-33.522476
+35,Escuela Básica El Sauce,-70.759404,-33.525228
+36,Escuela Particular La Montaña,-70.762878,-33.523441
+37,Escuela Especial Elias Canessa Vergara,-70.764282,-33.515736
+38,Escuela Básica Franz Liszt,-70.76343,-33.515547
+39,Escuela Básica Christ School,-70.765022,-33.508676
+40,Escuela Especial Los Corceles,-70.769459,-33.513539
+41,Centro Educ. De Adult Bdo. Ohiggins De M,-70.762502,-33.509544
+42,Colegio Victoriano,-70.771202,-33.511346
+43,Colegio Centro de Educ Perm.De Adultos S,-70.753585,-33.516106
+44,Escuela Especial Rinconada,-70.783726,-33.506828
+45,Colegio Heroes De Maipu,-70.767082,-33.503546
+46,Escuela Básica De Assis,-70.767292,-33.508182
+47,Escuela Especial Semillita de Jesús,-70.767932,-33.506006
+48,Escuela Básica Saint Francis College,-70.767942,-33.505326
+49,Colegio Nuevos Castaños de Maipú,-70.767337,-33.508755
+50,Colegio de Adultos Itsa,-70.767289,-33.508267
+51,Liceo José Ignacio Zenteno,-70.769018,-33.503123
+52,Colegio de Adultos Prebisteriano de Maipú,-70.764636,-33.501565
+53,Escuela Básica N°263 Ramón Freire,-70.771302,-33.498296
+54,Escuela Especial Mi Nuevo Arlequín,-70.763239,-33.498613
+55,Colegio Instituto Humanidades Bdo. O'Hi,-70.75679,-33.505369
+56,Escuela Básica El Porvenir,-70.753416,-33.503418
+57,Escuela Básica Pehuen,-70.753043,-33.503106
+58,Escuela Especial Sagrada Familia,-70.759072,-33.5067
+59,Escuela Especial Comunicate,-70.760933,-33.506686
+60,Escuela Básica Instituto Luis Gandarilla,-70.755106,-33.503865
+61,Escuela Básica Sister Verenance,-70.752633,-33.506706
+62,Escuela Básica Emaus de Maipú,-70.754323,-33.499966
+63,Escuela Especial Santa Teresa de Los Andes,-70.754691,-33.499622
+64,Colegio Royal American School,-70.76221,-33.502076
+65,Escuela Especial Barcelona,-70.762083,-33.4972
+66,Liceo Industrial,-70.760684,-33.493989
+67,Escuela Especial Profesora Raquel Torres,-70.759183,-33.494897
+68,Colegio Centro Educacional Rousseau,-70.763131,-33.486103
+69,Escuela Especial Plaza Sésamo,-70.766654,-33.489302
+70,Escuela Básica Y Especial Mario Baeza,-70.769128,-33.489559
+71,Escuela Especial Georgina De Las Nieves,-70.694386,-33.572034
+72,Escuela Especial Santa María del Bosque,-70.689141,-33.572801
+73,Escuela Especial Idelen,-70.698847,-33.571119
+74,Centro Educacional Denver Colorado Schoo,-70.695316,-33.572394
+75,Escuela Especial Dame La Mano,-70.667017,-33.568774
+76,Colegio Politecnico Maria Griselda Vall,-70.664798,-33.572794
+77,Liceo Elena Caffarena Morice,-70.666787,-33.570363
+78,Escuela Diferencial Juan Sandoval,-70.682699,-33.564336
+79,Escuela Particular Marvit School,-70.683579,-33.568518
+80,Escuela La Farola,-70.681508,-33.562799
+81,Escuela Especial Manantial del Bosque,-70.678014,-33.563245
+82,Escuela Especial Semillitas De El Bosque,-70.679809,-33.562406
+83,Escuela Especial Bosque de Niños,-70.677756,-33.558521
+84,Escuela Básica El Bosque,-70.681215,-33.56184
+85,Escuela Especial Los Copihues De El Bosque,-70.671117,-33.561684
+86,Soc Educacional Ludilen Limitada,-70.665593,-33.558663
+87,Escuela Particular Campanita,-70.666642,-33.559339
+88,Escuela Básica The Forest College,-70.671897,-33.553765
+89,Liceo Villa El Sol,-70.670249,-33.554513
+90,Escuela Particular Kennedy,-70.698277,-33.533625
+91,Escuela Básica Saint Phillips Of Nery,-70.693646,-33.532305
+92,Escuela Especial Addenun N 2,-70.692016,-33.533425
+93,Escuela Especial Trem-Tremo,-70.678982,-33.551124
+94,Centro Educacional Matías Cousiño,-70.676897,-33.551456
+95,Escuela Particular José Miguel Carrera,-70.675658,-33.551741
+96,Escuela Básica Los Lagos De Chile,-70.677717,-33.544405
+97,Escuela De Parvulos Y Especial Yampai,-70.674255,-33.550666
+98,Escuela Especial San Mateo de El Bosque,-70.66507,-33.552528
+99,Colegio Antil Mawida,-70.668097,-33.544251
+100,Colegio José Luis Lagrange,-70.664755,-33.531115
+101,Escuela Básica Arista Vitae,-70.668897,-33.532165
+102,Escuela Particular Graciela Letelier de Ibáñez,-70.6677,-33.539081
+103,Escuela Especial Particular Yungay,-70.670277,-33.530495
+104,Escuela Especial Dalcahue Sur,-70.677961,-33.539576
+105,Escuela José Prieto Vial,-70.738184,-33.508736
+106,Liceo El Llano De Maipu,-70.743384,-33.516386
+107,Escuela Especial Los Aromos de Maipú,-70.750657,-33.509807
+108,Liceo Mater Purissima,-70.747234,-33.505196
+109,Escuela Básica Hermanos Carrera de Maipú,-70.750173,-33.503666
+110,Escuela Especial Monseñor Escrivá de Balaguer,-70.745274,-33.500556
+111,Colegio El Redentor,-70.751693,-33.501146
+112,Colegio San Valentin De Maipu,-70.742299,-33.507716
+113,Colegio San Andres De Maipu,-70.737824,-33.487206
+114,Escuela Básica República De Guatemala,-70.749496,-33.497029
+115,Escuela Especial Aulenco,-70.734876,-33.4887
+116,Escuela de Párvulos y Lenguaje Gabriela Mistral,-70.740587,-33.492923
+117,Escuela Especial Sor Teresa,-70.727161,-33.507515
+118,Colegio Peter College,-70.726885,-33.502718
+119,Escuela Básica San Agustín,-70.722175,-33.500974
+120,Colegio Peter College,-70.725933,-33.502572
+121,Colegio Akori,-70.721258,-33.499087
+122,Escuela Especial Santa Teresa de Ávila D,-70.724804,-33.489366
+123,Colegio Politecnico Aleman Albert Einst,-70.721581,-33.495565
+124,Sociedad Educacional El Sembrador,-70.725892,-33.493652
+125,Colegio Especial Madre Teresa de Calcuta,-70.697989,-33.530893
+126,Escuela Especial Newen,-70.688296,-33.515486
+127,Escuela Básica Willis Collins Hooven Kur,-70.668157,-33.525725
+128,Escuela Particular Saint Phillips of Nery,-70.674565,-33.53066
+129,Escuela Básica y Especial Despertar de Lo Espejo,-70.683246,-33.51827
+130,Colegio Santa Adriana De Lo Espejo,-70.674597,-33.511316
+131,English Ladies School,-70.667364,-33.517958
+132,Escuela Básica Salomon Sack,-70.684925,-33.51458
+133,Escuela Especial El Riel,-70.690499,-33.504404
+134,Escuela Especial Particular Papelucho,-70.666337,-33.5068
+135,Escuela Particular Hansel Y Gretel,-70.665667,-33.507676
+136,Sociedad Educacional Los Chiquitines de Pedro Aguirre Cerda,-70.684853,-33.488604
+137,Escuela De Parvulos Y Especial Luis Semb,-70.682007,-33.490716
+138,Escuela Básica Padre Fidel Abarca,-70.677616,-33.489995
+139,Escuela Particular Amigos,-70.665666,-33.495462
+140,Escuela Particular La Ronda De San Miguel,-70.669845,-33.490642
+141,Escuela Especial Y Lenguaje Rocio,-70.669857,-33.491392
+142,Escuela Especial Alta-Vida,-70.761266,-33.486479
+143,Escuela Especial Packamawa Limitada,-70.758553,-33.465707
+144,Escuela de Lenguaje Manquemapu,-70.756746,-33.48267
+145,Colegio Padre Hurtado de Pudahuel,-70.753094,-33.45883
+146,Escuela Especial de Lenguaje Voces,-70.763103,-33.441617
+147,Colegio Terra Australis,-70.771788,-33.438874
+148,Escuela Básica N°912 Ellen College,-70.764102,-33.431804
+149,Escuela Especial Las Barrancas,-70.769368,-33.436607
+150,Escuela Particular José Miguel Carrera,-70.763164,-33.436135
+151,Escuela Básica Villa San Ignacio,-70.770653,-33.433976
+152,Escuela Especial Jesús Nazareno,-70.760193,-33.442287
+153,Liceo de Adultos Alberto Galleguillos,-70.755615,-33.442485
+154,Escuela Teniente Hernán Merino Correa,-70.761325,-33.432252
+155,Escuela Particular Suns School,-70.766464,-33.428804
+156,Escuela Especial Pudahuel Norte,-70.760942,-33.427481
+157,Colegio Polivalente San Luis de Beltrán,-70.770332,-33.429485
+158,Escuela Básica San Daniel,-70.764908,-33.428563
+159,Escuela Básica La Unión,-70.757226,-33.42777
+160,Centro Educacional San Andrés,-70.747898,-33.484641
+161,Colegio Carmela Larrain De Infante,-70.737224,-33.479006
+162,Escuela Básica Kind's School,-70.760589,-33.49651
+163,Escuela Esp Leng Nuestra Señora del Buen Consejo,-70.742983,-33.474934
+164,Escuela de Lenguaje Semillita de Jesús 2,-70.751335,-33.46762
+165,Colegio Halley Anexo,-70.728494,-33.481316
+166,Colegio Halley,-70.729204,-33.477426
+167,Colegio de Adultos Santa María del Trabajo,-70.726718,-33.47118
+168,Escuela Particular Holanda,-70.722432,-33.467861
+169,Escuela Básica La Merced,-70.729838,-33.472205
+170,Escuela Particular Children's School,-70.714638,-33.471241
+171,Escuela Particular Amanecer,-70.720312,-33.470954
+172,Escuela Especial Cantos Nuevos,-70.720054,-33.471274
+173,Escuela Especial Tripantu,-70.727308,-33.470329
+174,Escuela Especial Nuestra Señora del Buen Consejo,-70.735264,-33.464007
+175,Escuela de Lenguaje Santa Teresa de Jesús,-70.739244,-33.463307
+176,Escuela Básica Puerto Futuro,-70.745934,-33.461007
+177,Escuela Villa Lourdes Anexo,-70.737634,-33.451407
+178,Escuela Básica Dra. Victoria García,-70.730514,-33.451956
+179,Escuela Básica Villa Lourdes,-70.735082,-33.451911
+180,Escuela Básica Poeta Vicente Huidobro,-70.734414,-33.451227
+181,Escuela Básica Melvyn Jones,-70.740771,-33.443019
+182,Escuela Especial Mi Mundo en Palabras,-70.714203,-33.445314
+183,Escuela de Lenguaie Rucamalén Lo Prado,-70.719357,-33.445053
+184,Liceo Teniente Dagoberto Godoy Nº 3,-70.713842,-33.450508
+185,Centro Educacional De Adultos,-70.71446,-33.444284
+186,Escuela Básica Golda Meier,-70.717993,-33.450161
+187,Fundación CELEI,-70.718287,-33.448271
+188,Escuela Especial Rucamalen,-70.719219,-33.444503
+189,Escuela Básica San Pedro,-70.692546,-33.483696
+190,Escuela Especial América del Sur,-70.692504,-33.483894
+191,Escuela Particular Pío XII,-70.668273,-33.478319
+192,Escuela Básica Particular Jacqueline Kennedy,-70.670023,-33.479418
+193,Colegio Particular Población Alessandri,-70.665366,-33.482431
+194,Escuela Especial Virgen de Las Peñas,-70.670917,-33.47291
+195,Escuela de Lenguaje Mi Espacio,-70.671397,-33.473693
+196,Liceo De Adultos Luis Gomez Catalan,-70.698071,-33.455292
+197,Escuela Básica Arturo Alessandri Palma,-70.698281,-33.455296
+198,Escuela Particular San José School,-70.704224,-33.454573
+199,Escuela Básica Unión Latino Americana,-70.691792,-33.463537
+200,Escuela Especial de Lenguaje Traga Luz,-70.686535,-33.463135
+201,Colegio Sao Paulo,-70.69378,-33.458604
+202,Liceo Metropolitano,-70.689671,-33.455399
+203,Escuela Especial Estación Acuarela,-70.691697,-33.456136
+204,Escuela Especial Raulí,-70.692746,-33.455817
+205,Escuela Especial Las Espigas de Estación Central,-70.69309,-33.449153
+206,Escuela Diferencial Belén de Quinta Normal,-70.706196,-33.447443
+207,Escuela Particular Frings College,-70.707551,-33.453679
+208,Liceo Ruiz Tagle,-70.688856,-33.451634
+209,Escuela Especial Óscar Castro,-70.701597,-33.44379
+210,Colegio Polivalente Príncipe De Gales,-70.695235,-33.449391
+211,Escuela Especial Guilliver,-70.697882,-33.445705
+212,Escuela Particular Andrés Bello,-70.69449,-33.445088
+213,Colegio Mirasol,-70.66468,-33.463243
+214,Liceo Alto Palena,-70.670633,-33.454183
+215,Escuela Básica República del Ecuador,-70.670641,-33.44899
+216,Escuela Especial San José Obrero,-70.672309,-33.443445
+217,Escuela Especial Edmundo D'Amicis,-70.673623,-33.445476
+218,Colegio de Adultos Yanquiray,-70.668797,-33.443567
+219,Escuela Jardín Lo Prado,-70.732022,-33.437108
+220,Escuela Particular Rapa Nui,-70.730772,-33.440741
+221,Escuela Especial Altué de Cerro Navia,-70.742825,-33.426489
+222,Escuela Particular Robert Kennedy,-70.734542,-33.428975
+223,Villa Universidad Gabriela Mistral,-70.721725,-33.436858
+224,Escuela Especial Lorenzo Eiting,-70.711045,-33.437447
+225,Escuela Especial Palomar,-70.717959,-33.433766
+226,Escuela Básica Neptuno,-70.727704,-33.434828
+227,Escuela Básica Ciudad de Caracas,-70.710311,-33.43971
+228,Escuela Particular Monte Grande,-70.720797,-33.432035
+229,Escuela Especial Rugendas,-70.728399,-33.426518
+230,Escuela Especial La Pampa,-70.720675,-33.426758
+231,Escuela Especial Agora,-70.720285,-33.427078
+232,Liceo Politécnico San Francisco Solano,-70.721525,-33.431701
+233,Escuela Básica Hispano Inglés,-70.721855,-33.429518
+234,Escuela Especial Padre Pio College,-70.716651,-33.429198
+235,Escuela Especial Apravi,-70.711063,-33.425683
+236,Colegio Polivalente Falcon College,-70.713622,-33.426306
+237,Escuela Especial Reyes de España,-70.713675,-33.431218
+238,Escuela Básica Falcon College Little,-70.710795,-33.426868
+239,Escuela Básica Angelmó,-70.714405,-33.425528
+240,Colegio Saint Mark,-70.717338,-33.425742
+241,Escuela Particular María Cristina,-70.718235,-33.424672
+242,Comp. De Adul. Prof. Georgina Salas Dina,-70.742014,-33.41543
+243,Escuela Básica Santander de España,-70.741804,-33.415546
+244,Centro Educacional de Adultos,-70.741307,-33.417936
+245,Escuela Especial Profesora Elsa Benítez,-70.735842,-33.403303
+246,Colegio de Adultos Valle de Azapa,-70.736576,-33.406427
+247,Escuela Antumalal,-70.714166,-33.418352
+248,Escuela Básica R.P.Gustavo Le Paige S.J.,-70.728914,-33.410368
+249,Escuela Básica España,-70.729102,-33.419489
+250,Escuela Especial Calin,-70.726109,-33.418673
+251,Escuela Especial Santa Rita De Casia De,-70.713565,-33.415368
+252,Escuela Básica Dr. Trevisio Girardi Tonel,-70.72873,-33.419989
+253,Escuela Básica Intendente Saavedra,-70.727679,-33.417853
+254,Escuela Particular Carmen Chacón,-70.710824,-33.414525
+255,Centro Educacional Renca,-70.728664,-33.401658
+256,Escuela Palabras Mágicas Quinta Normal,-70.709124,-33.408884
+257,Colegio de Adultos Laura Vicuña de Renca,-70.709935,-33.402548
+258,Escuela Especial Aumen,-70.703786,-33.434128
+259,Centro Educacional Rayen,-70.703406,-33.439497
+260,Escuela Industrial Simón Bolívar,-70.703166,-33.437638
+261,Escuela Espec Ntra Sra Del Buen Consej I,-70.693648,-33.441997
+262,Escuela Básica Particular N°488 Zenon Torrealba,-70.690196,-33.433824
+263,Colegio Corazón de Jesús,-70.700046,-33.426458
+264,Escuela Especial San Jorge de Quinta Normal,-70.692386,-33.424308
+265,Escuela Diferencial Los Lirios,-70.698292,-33.422429
+266,Escuela Especial Niños de la Luna,-70.706325,-33.422205
+267,Escuela Particular Nuevo Horizonte,-70.701186,-33.431368
+268,Escuela N°1124 Alianza Americana,-70.690215,-33.431269
+269,Colegio Gabriela Mistral Sociedad Educacional,-70.68443,-33.438423
+270,Escuela Especial Integracion Plena,-70.678408,-33.442849
+271,Escuela Básica Hospitalaria San Juan de Dios,-70.678819,-33.442321
+272,Liceo Comercial Eliodoro Dominguez,-70.678297,-33.437997
+273,Escuela Especial Santiago Apóstol,-70.680977,-33.435628
+274,Colegio Pedro de Valdivia- Agustinas,-70.664516,-33.441977
+275,Colegio San Antonio,-70.669104,-33.437538
+276,Colegio San Sebastian,-70.665518,-33.437277
+277,Colegio Nuevo Hispano Chileno,-70.670637,-33.440774
+278,Escuela Básica República de Israel,-70.674657,-33.439147
+279,Colegio Santa Teresita del Niño Jesús,-70.666324,-33.43519
+280,Escuela Básica Divina María,-70.669768,-33.43662
+281,Escuela Básica Doctor Luis Calvo Mackenna,-70.668607,-33.435268
+282,Escuela Especial Rayito de Luz de Quinta,-70.701068,-33.414002
+283,Escuela Especial Hospital Felix Bulnes C,-70.696796,-33.414978
+284,Escuela Especial T Y C School,-70.703196,-33.405398
+285,Escuela Básica Roquer,-70.702386,-33.405728
+286,Centro Educacional Federico Garcia Lorca,-70.705104,-33.405022
+287,Escuela Especial Dickens College,-70.675482,-33.417099
+288,Escuela Básica Santa Teresita,-70.67329,-33.412314
+289,Escuela Especial Particular Nueva Senda,-70.684823,-33.413229
+290,Colegio Jean Jacques,-70.665411,-33.401205
+291,Escuela Especial Aloa,-70.667328,-33.400488
+292,Escuela Básica Luis Galdames,-70.672957,-33.405868
+293,Escuela Básica Las Américas Modernas,-70.667099,-33.407894
+294,Escuela Especial Santo Tomas Apostol,-70.668477,-33.400348
+295,Escuela Básica Ruth,-70.671997,-33.401308
+296,Escuela Particular Isla de Pascua,-70.67326,-33.407458
+297,Escuela San Jorge,-70.677514,-33.4019
+298,Colegio Juan Pablo,-70.676244,-33.401302
+299,Escuela de Adultos El Almendral,-70.632096,-33.620576
+300,Colegio De Adultos Instituto Humboldt,-70.628446,-33.622186
+301,Escuela Especial José Maza Fernández,-70.636982,-33.622074
+302,Colegio Instituto San Carlos,-70.636887,-33.620121
+303,Escuela Básica Particular Arcángel de María,-70.642675,-33.621054
+304,Liceo Villa La Pintana,-70.635139,-33.614273
+305,Escuela Básica Y Especial Centilen,-70.627316,-33.614624
+306,Liceo Polivalente Los Guindos,-70.635939,-33.615963
+307,Escuela Especial El Olivar,-70.642648,-33.613573
+308,Centro De Desarrollo Del Lenguaje,-70.649578,-33.578426
+309,Escuela Especial Nueva Alborada,-70.644798,-33.579554
+310,Escuela Especial Planeta de Niños,-70.626801,-33.58281
+311,Escuela Básica Forjadores Del Futuro,-70.616861,-33.586439
+312,Escuela Especial Sn Miguel De Nva Extrem,-70.613072,-33.589765
+313,Colegio Hernán Larraín Peró,-70.615332,-33.583438
+314,Escuela Básica Paul Harris El Bosque,-70.659118,-33.567574
+315,Escuela Nemesio Antúnez,-70.663447,-33.570784
+316,Escuela Especial El Nidito,-70.660297,-33.563282
+317,Colegio Santa Fe,-70.661748,-33.552795
+318,Liceo de Adultos Ceia de La Pintana,-70.628457,-33.559796
+319,Escuela Especial Madre María Mazzarello,-70.654692,-33.548799
+320,Escuela Particular Santa María Mazzarello,-70.655223,-33.549038
+321,Escuela Especial Jesús del Bosque,-70.654575,-33.548391
+322,Escuela Especial Dalcahue Sur 2,-70.653918,-33.550365
+323,Escuela Básica Abet,-70.658858,-33.543055
+324,Escuela Particular San Martín de Porres,-70.663278,-33.545025
+325,Escuela Particular Children's College,-70.660817,-33.545246
+326,Escuela Especial Edén de San Ramón,-70.651046,-33.5452
+327,Escuela Especial Cecla,-70.655646,-33.535352
+328,Escuela Básica Rosa Marckmann De Gonzale,-70.655485,-33.534905
+329,Colegio de Adultos Centro de Educación Integral de,-70.662662,-33.53175
+330,Escuela Especial Diego Thompson,-70.650047,-33.536823
+331,Escuela Especial Particular Galvarino,-70.646156,-33.540449
+332,Escuela Sergio Silva Acuña,-70.651684,-33.53338
+333,Escuela Básica Villa Nueva,-70.647278,-33.534835
+334,Centro Educacion Integral Adultos,-70.63357,-33.548543
+335,Escuela Básica Educadores De Chile,-70.640739,-33.537005
+336,Escuela Especial Santa Rita de Casia,-70.633279,-33.532005
+337,Escuela Básica Francisco De Miranda,-70.63577,-33.53115
+338,Escuela Particular Especial Nuestro Mundo,-70.636568,-33.53103
+339,Escuela Particular Elsa Ramirez,-70.636173,-33.53185
+340,Escuela Básica Francisco Ramírez,-70.636312,-33.53213
+341,Escuela Básica Maurice And Nataly School,-70.635219,-33.534385
+342,Escuela Especial Güenipillan,-70.630709,-33.539015
+343,Escuela Especial Teresiana del Esfuerzo,-70.599175,-33.560974
+344,Escuela Especial Palu,-70.603456,-33.55272
+345,Escuela Básica Los Quillayes,-70.592706,-33.565676
+346,Escuela Básica San Lorenzo,-70.584458,-33.564025
+347,Escuela Básica Santa María del Pilar,-70.588271,-33.565544
+348,Colegio Polivalente Lovaina,-70.579632,-33.564064
+349,Escuela Básica Albert Schweitzer,-70.576141,-33.563408
+350,Escuela Básica Los Pinitos,-70.596981,-33.561754
+351,Colegio London,-70.594885,-33.55832
+352,Escuela Especial Nuestra Senora De Lourdes,-70.59753,-33.561854
+353,Escuela Básica Las Lilas,-70.576817,-33.562201
+354,Escuela Básica Padre Chaminade,-70.577272,-33.561664
+355,Escuela Básica Portales,-70.577037,-33.562241
+356,Escuela Particular Los Copihues,-70.57866,-33.563076
+357,Escuela Especial Paso A Paso,-70.586628,-33.557635
+358,Escuela Especial Kades Barnea,-70.580083,-33.55731
+359,Escuela Particular Laura Elgueta,-70.604706,-33.546503
+360,Escuela Especial Anakena,-70.599111,-33.533115
+361,Escuela Basica Nelquihue,-70.614722,-33.537258
+362,Escuela Especial Marta y Berta,-70.60289,-33.538845
+363,Escuela Especial San Martín,-70.595741,-33.550535
+364,Escuela Especial Arrayán,-70.593451,-33.546765
+365,Escuela Básica Particular Manuel Vicuña Larraín,-70.596282,-33.547189
+366,Escuela Particular John Paul School,-70.596239,-33.544983
+367,Colegio General Estanislao Del Canto,-70.578402,-33.547015
+368,Colegio Santiago,-70.57705,-33.550009
+369,Escuela Basica Santa Ana De La Luz,-70.577722,-33.551605
+370,Escuela Básica del Poniente,-70.587006,-33.548507
+371,Colegio Almendral,-70.589017,-33.537678
+372,Colegio Las Pléyades,-70.597553,-33.535604
+373,Escuela Básica Presidente Lincoln,-70.588088,-33.53561
+374,Escuela Básica Millawe,-70.576402,-33.537155
+375,Escuela Especial Melodía de La Florida,-70.576312,-33.537375
+376,Escuela Basica Danes,-70.586776,-33.537674
+377,Liceo Tecnico Femenino Diego Portales,-70.580332,-33.536775
+378,Colegio Amancay de La Florida,-70.577442,-33.537602
+379,Escuela Básica República Dominicana,-70.584061,-33.532405
+380,Escuela Especial Pablo Neruda de La Florida,-70.585599,-33.533976
+381,Colegio Raimapú,-70.582016,-33.532164
+382,Escuela Particular Especial Nuevo Rumbo,-70.586455,-33.535618
+383,Escuela Especial Edén,-70.656508,-33.523945
+384,Colegio Particular Villa Jesus,-70.655508,-33.521249
+385,Escuela Especial El Alba de La Cisterna,-70.656418,-33.521062
+386,Centro Educacional Santa Clara,-70.662325,-33.519922
+387,Escuela de Lenguaje San Nicolás,-70.663169,-33.520771
+388,Escuela Básica Ema Diaz Sierra,-70.642695,-33.529784
+389,Escuela Básica Nuestro Mundo,-70.642423,-33.530446
+390,Escuela Básica Armi,-70.646618,-33.528535
+391,Escuela Especial El Arca de Los Niños,-70.644724,-33.521402
+392,Escuela Especial Sol Naciente,-70.646578,-33.521953
+393,Escuela Básica La Raíz Y La Espiga,-70.645117,-33.515149
+394,Princess Margaret College,-70.645761,-33.513111
+395,Escuela Especial Puerta Abierta,-70.653509,-33.518578
+396,Escuela Básica Guía Estudiantil,-70.65038,-33.518131
+397,Escuela Particular Locarno,-70.66168,-33.517888
+398,Centro Educacional Lincoln College,-70.659308,-33.515546
+399,Colegio Manantial de San Miguel,-70.66363,-33.510951
+400,Colegio de Adultos Vasco de Gama,-70.656794,-33.509185
+401,Liceo Politécnico San Luis,-70.656781,-33.509149
+402,Escuela Especial Gribel,-70.628219,-33.521652
+403,Escuela Colegio Alberto Blest Gana,-70.638063,-33.519506
+404,Escuela Básica Particular Estrella De Chile,-70.631608,-33.530072
+405,Escuela Básica Heidi English School,-70.636659,-33.52056
+406,Escuela Básica Pumanque,-70.637747,-33.520796
+407,Escuela Especial Despertares,-70.621884,-33.529799
+408,Colegio Betania - Talleres Prevocacionales Hogar De Cristo,-70.635221,-33.528564
+409,Escuela Particular Javiera Carrera,-70.634802,-33.517064
+410,Col De Adul Cent De Educ Int De Adul La,-70.633157,-33.516388
+411,Escuela Básica Deutschland,-70.641079,-33.517786
+412,Escuela Especial Nuestra Señora De Monserrat,-70.640929,-33.519056
+413,Liceo Comercial Javiera Y Jose L.Carrera,-70.637639,-33.515496
+414,Escuela Básica la Castrina,-70.633143,-33.516452
+415,Escuela Básica Santa Fé,-70.637689,-33.513576
+416,Escuela Especial Cantares,-70.625969,-33.515696
+417,Escuela Especial Francisca Mackarena,-70.627966,-33.516398
+418,Escuela de Lenguaje Rayún,-70.654528,-33.507346
+419,Escuela Básica Territorio Antártico,-70.662048,-33.505516
+420,Escuela Especial Amantu,-70.660533,-33.498312
+421,Escuela Particular y Colegio Chile,-70.653399,-33.500886
+422,Escuela Básica N°221 Santa Catalina de San Miguel,-70.643039,-33.507476
+423,Escuela Básica Juan Bautista,-70.647318,-33.507616
+424,Centro Educacional San Luis,-70.650922,-33.507363
+425,Escuela Básica Particular N°23 Colegio Santa Ana,-70.647034,-33.506771
+426,Escuela Especial De Adultos Hugo Morales Bizama,-70.646939,-33.49769
+427,Escuela Particular Fernando de Aragón,-70.658568,-33.497246
+428,Escuela Básica Spring College N 2 2039,-70.663123,-33.496595
+429,Escuela Básica Gabriela Mistral,-70.655724,-33.493059
+430,Escuela Básica Alfred Binet School,-70.657212,-33.491201
+431,Escuela Especial Tu Esperanza,-70.663715,-33.489673
+432,Liceo Técnico A-100 San Miguel,-70.652611,-33.496776
+433,Escuela Básica Los Carrera,-70.648038,-33.495856
+434,Colegio Pan American College,-70.651447,-33.487672
+435,Escuela Básica Álvarez de Toledo,-70.645585,-33.490001
+436,Escuela Básica Y Especial San Clemente,-70.652118,-33.488126
+437,Escuela Especial Tecnológica,-70.649819,-33.491442
+438,Escuela Básica Particular Rainbow School,-70.631336,-33.500762
+439,Escuela Especial Pirámide,-70.636236,-33.503651
+440,Escuela Especial Jesús del Bosque,-70.637413,-33.504104
+441,Escuela Especial Vocare,-70.625061,-33.498941
+442,Escuela Especial de Lenguaje Chile Cuba,-70.627698,-33.501311
+443,Escuela Especial Carrusel,-70.632639,-33.498196
+444,Escuela Básica Lucila Godoy,-70.642138,-33.501666
+445,Escuela Básica Particular Queen & Flowers College,-70.63093,-33.496134
+446,Escuela Especial Arboliris,-70.629885,-33.489965
+447,Liceo Polivalente Adventista Stgo. Sur,-70.628276,-33.495836
+448,Colegio Mauricio Rugendas,-70.599666,-33.527003
+449,Escuela Especial Mi Casita,-70.609597,-33.521952
+450,Colegio Cristiano Bethel N.3,-70.608592,-33.520643
+451,Escuela Especial Angel Riviere,-70.603572,-33.523972
+452,Escuela Particular Elliot College,-70.61985,-33.524445
+453,Casa Azul,-70.6188,-33.523385
+454,Escuela Basica Y Especial Andres Rey,-70.601718,-33.52121
+455,Colegio de Adultos Manuel Bulnes,-70.609958,-33.515921
+456,Escuela Especial Jean Piaget,-70.607178,-33.512663
+457,Escuela Especial Abra Palabra,-70.614564,-33.511642
+458,Colegio Manuel Bulnes de La Florida,-70.610313,-33.516179
+459,Colegio Santa Cecilia De La Florida,-70.607453,-33.512821
+460,Escuela Particular Saint Germaine School,-70.596276,-33.52943
+461,Colegio Polivalente Vicente Valdés,-70.597442,-33.522963
+462,Escuela de Lenguaje San Gabriel,-70.590023,-33.523137
+463,Escuela Básica San Juan,-70.583919,-33.528004
+464,Escuela Básica Santiago de Chile,-70.578752,-33.509836
+465,Escuela Especial Varesca,-70.578546,-33.511424
+466,Escuela Especial Genesis 2001,-70.581492,-33.508466
+467,Escuela Básica San Valentín,-70.579742,-33.510216
+468,Escuela Particular Los Castaños,-70.577922,-33.512686
+469,Escuela Particular Centro Educacional Santa Mónica,-70.618119,-33.498964
+470,Escuela Basica Marta Brunet,-70.607534,-33.50471
+471,Escuela Básica Los Húsares,-70.609358,-33.492729
+472,Escuela Especial Nazareno,-70.595381,-33.498916
+473,Sociedad Educacional Araucaria Limitada,-70.584199,-33.506051
+474,Escuela Básica Welcome School,-70.579042,-33.508156
+475,Escuela Básica Lumen Viae,-70.584871,-33.505246
+476,Escuela Especial Serafin,-70.596559,-33.490453
+477,Escuela Basica Cedi,-70.593933,-33.490917
+478,Colegio Polivalente Educadora Elena Roja,-70.56739,-33.56088
+479,Colegio Artistico Salvador,-70.567518,-33.560897
+480,Escuela Particular Lord Tomas Cochrane,-70.559473,-33.558964
+481,Escuela Especial Gabriela Mistral de La Florida,-70.563939,-33.560236
+482,Colegio Contempora de La Florida,-70.554722,-33.537881
+483,Escuela Básica Lo Cañas Anexo,-70.548486,-33.54663
+484,Escuela Especial Padre Pio,-70.575355,-33.537142
+485,Colegio Raíces Altazor,-70.553772,-33.532297
+486,Escuela Especial Tripantu de La Florida,-70.574885,-33.533733
+487,Escuela Básica Playground,-70.566042,-33.522075
+488,Escuela Especial Diversidad,-70.564922,-33.520745
+489,Soc Escuela de Lenguaje Diaz Y Montenegro Limitada,-70.57009,-33.523766
+490,Escuela Básica N°993 Antonio Borquez Solar,-70.569652,-33.513776
+491,Escuela Básica Peñihuen Andino,-70.562042,-33.517909
+492,Centro Educ. Adultos Cardenal Raul Silva,-70.553805,-33.523479
+493,Colegio Cristiano Emmanuel,-70.56431,-33.512327
+494,Escuela Lo Cañas,-70.552831,-33.5254
+495,Escuela Básica Laantaro,-70.545663,-33.521715
+496,Colegio Génesis,-70.571742,-33.503397
+497,Colegio Jorge Prieto Letelier,-70.564022,-33.507326
+498,Centro Educacional Eduardo de la Barra,-70.567545,-33.505814
+499,Colegio Giordano Bruno,-70.559563,-33.506396
+500,Colegio El Encuentro,-70.550669,-33.502978
+501,Escuela Básica Corpameg,-70.656434,-33.483867
+502,Escuela Particular Rocío De Los Ángeles,-70.661736,-33.477826
+503,Escuela Básica y Especial Barros Luco,-70.655272,-33.480368
+504,Colegio Pipan,-70.652548,-33.484296
+505,Escuela Especial Despertares,-70.659704,-33.484225
+506,Escuela Especial Los Cedros Del Libano,-70.652768,-33.484646
+507,Escuela Básica Piloto Pardo,-70.659202,-33.472556
+508,Liceo República de Brasil,-70.659202,-33.471989
+509,Escuela Especial Jorge Otte Gabler,-70.654738,-33.465567
+510,Liceo Inst. De Educación Media Claudio M,-70.649279,-33.474276
+511,Liceo de Adultos Metropolitano,-70.645404,-33.468691
+512,Colegio We Tripantu,-70.624009,-33.481431
+513,Escuela Robert Baden Powell School,-70.624165,-33.479632
+514,Colegio Arzobispo Manuel Vicuña,-70.640674,-33.486017
+515,Centro Educacional San Antonio de Padua,-70.641528,-33.47978
+516,Jardín Infantil Pelusita,-70.638518,-33.471928
+517,Escuela Básica Reyes Católicos,-70.62818,-33.467329
+518,Escuela Especial Castorcito,-70.633542,-33.475714
+519,Liceo Polivalente Libertador Gral.San Ma,-70.653291,-33.455526
+520,Colegio de Adultos Gladys Lazo,-70.644114,-33.446981
+521,Escuela Básica Hospitalar San Borja Arriarán,-70.642744,-33.46058
+522,Centro de Observación y Diagnostico,-70.644918,-33.459527
+523,Escuela Básica Municipal,-70.647918,-33.460787
+524,Escuela Especial Melodia,-70.652689,-33.455056
+525,Instituto Comercial Particular Arturo Prat,-70.642711,-33.458538
+526,Colegio de Adultos Sta.Vicenta María,-70.654261,-33.448674
+527,Liceo Francés,-70.662147,-33.44992
+528,Escuela Especial Cedin,-70.663718,-33.445067
+529,Instituto de Estudios Secundarios de la U. de Chile,-70.659098,-33.445277
+530,Colegio Santa Maria de Santiago,-70.643924,-33.451989
+531,Colegio de Adultos Centro de Educación Integral,-70.64787,-33.444022
+532,Colegio De Adult. Ins. Tabancura Sede Lo,-70.647798,-33.444987
+533,Escuela Especial Jan Van Dijk,-70.625424,-33.454058
+534,Escuela Especial San Francisco Para Niños Sordos,-70.632346,-33.456623
+535,Escuela Básica Manuel Antonio Matta,-70.625509,-33.453947
+536,Escuela Básica N°43 Patronato San Antonio,-70.638049,-33.464267
+537,Colegio Adventista Porvenir,-70.630956,-33.454796
+538,Colegio Oratorio Don Bosco,-70.641479,-33.454527
+539,Centro de Educación de Adultos El Prado,-70.636597,-33.457941
+540,Escuela Básica República de México,-70.636667,-33.44952
+541,Liceo Comercial Presidente Gabriel Gonzales Videla,-70.637231,-33.450044
+542,Escuela Básica Benjamín Vicuña Mackenna,-70.631759,-33.449247
+543,Escuela Básica Elvira Errázuriz,-70.631839,-33.448577
+544,Escuela Básica Spendix,-70.62098,-33.452897
+545,"Centro de Capacitación Laboral ""Los Castaños""",-70.620698,-33.44918
+546,Colegio Santa Margarita De Escocia,-70.626819,-33.450267
+547,Diferencial Doctor Alfonso Asenjo,-70.626609,-33.450227
+548,Liceo Instituto De Educacion De Adulto Mayor,-70.600808,-33.481949
+549,Escuela Básica Newton School,-70.609764,-33.4837
+550,Escuela Básica República de Francia,-70.600421,-33.467437
+551,Liceo Politécnico Presidente Manuel Montt,-70.60661,-33.466234
+552,Liceo Politécnico Pedro de Valdivia,-70.606614,-33.466321
+553,Colegio Psicopedagogico Juan Wesley,-70.602261,-33.471377
+554,Colegio de Adultos Rockito,-70.588791,-33.480449
+555,Escuela Especial Ayelen,-70.587818,-33.478498
+556,Escuela Basica Ellen Gould School,-70.584936,-33.481219
+557,Soc Educacional Sandeli,-70.587202,-33.480346
+558,Colegio Nº 2 de Ñuñoa,-70.578799,-33.469351
+559,Centro Politécnico de Ñuñoa,-70.579171,-33.470193
+560,Colegio La Cantera,-70.60749,-33.460637
+561,Escuela Básica Renacimiento Nº 1,-70.61974,-33.460007
+562,Escuela Básica Preciosa Sangre,-70.605133,-33.458122
+563,Escuela de Lenguaje StelLa Maris,-70.611967,-33.460278
+564,Colegio Isabel La Católica,-70.603849,-33.447606
+565,Gimnasio Colegio Santa Gema Galgani,-70.599148,-33.448649
+566,Colegio Hospital De Carabineros,-70.607847,-33.450498
+567,Colegio Aurora de Chile,-70.600865,-33.445318
+568,Escuela Especial Exequiel González,-70.600902,-33.445213
+569,Escuela Especial Nuevo Mundo,-70.602142,-33.448966
+570,Escuela Especial Ceintrale,-70.592321,-33.458337
+571,Colegio Akros,-70.589106,-33.455197
+572,Colegio la Fontaine,-70.579986,-33.453392
+573,Escuela Especial N°649 Miguel Arcangel,-70.590417,-33.450289
+574,Colegio The Angel's School,-70.594791,-33.447147
+575,Escuela Especial Dulce Compañía,-70.584943,-33.446529
+576,Colegio De Adultos Instituto Icel,-70.663998,-33.441747
+577,Colegio De Adultos Instituto Andes,-70.64577,-33.435345
+578,Escuela Básica Libertadores De Chile,-70.662012,-33.435919
+579,Colegio de Adultos Fermín Vivaceta,-70.661548,-33.433397
+580,Instituto Comercial Libertador Bernardo O'Higgins,-70.654228,-33.424953
+581,Colegio George Washington,-70.656092,-33.424447
+582,Colegio Industrial Vasco Nuñez de Balboa,-70.655243,-33.424273
+583,Liceo Ignacio Carrera Pinto,-70.651708,-33.424398
+584,Liceo Paula Jaraquemada,-70.646774,-33.425856
+585,Liceo Comercial Luis Correa Prieto,-70.643506,-33.421999
+586,Colegio de Adultos Instituto San Sebastián,-70.633476,-33.434447
+587,Instituto Nuevo Bilbao,-70.626814,-33.439044
+588,Colegio Superior Cambridge,-70.630018,-33.439695
+589,Instituto San Sebastián De Providencia,-70.633016,-33.43459
+590,Colegio Santa María de Providencia,-70.62681,-33.440989
+591,Colegio Iberoamericano,-70.661708,-33.415378
+592,Escuela Básica Hospitalaria Roberto del Río,-70.654588,-33.416848
+593,Sala Cuna y Jardín Infantil Capullitos,-70.660457,-33.412696
+594,Escuela Especial San Agustín de Independencia,-70.662402,-33.417583
+595,Liceo Polivaletnte Plus Ultra,-70.656899,-33.420877
+596,Escuela Básica Arturo Merino Benítez,-70.655711,-33.41484
+597,Centro De Lenguaje Marcela Paz,-70.661838,-33.407578
+598,Colegio Politécnico Avenida Independencia,-70.659151,-33.409147
+599,Colegio Politécnico Avenida Independencia,-70.659575,-33.409746
+600,Colegio Alvaro Covarrubias Arlegui,-70.660513,-33.40356
+601,Escuela Especial Magos,-70.642973,-33.408242
+602,Escuela Fernanda Frias Retamal,-70.644565,-33.408628
+603,Escuela Especial Renaceres,-70.644334,-33.408718
+604,Escuela Básica Instituto Camilo Henríquez,-70.647066,-33.407432
+605,Escuela Especial Santa Teresa de Avila,-70.648598,-33.404308
+606,Escuela Especial Epumalen,-70.642536,-33.404038
+607,Escuela Particular San José,-70.645306,-33.404191
+608,Complejo Educacional Juanita Fernandez Solar,-70.64375,-33.400989
+609,Liceo Polivalente Rafael Donoso Carrasco,-70.651402,-33.400349
+610,Escuela Especial Arcoiris de Recoleta,-70.652057,-33.403152
+611,Escuela Anne Eleonor Roosevelt,-70.626265,-33.412831
+612,Escuela Básica Rafael Valdivieso,-70.636481,-33.412697
+613,Instituto Capitan Jose Luis Araneda C.,-70.634109,-33.406718
+614,Escuela Básica El Pequeño Estudiante,-70.633879,-33.405598
+615,Escuela Básica Ramón Freire,-70.636418,-33.407814
+616,Escuela Especial Antulemu,-70.627683,-33.398894
+617,Colegio Albert Einstein,-70.6243,-33.405458
+618,Colegio De Adultos Fedeso,-70.632641,-33.406673
+619,Escuela Particular Jaime Eyzaguirre,-70.632557,-33.401383
+620,Escuela Básica María Jesús,-70.617628,-33.439444
+621,Colegio Latinoamericano de Integración,-70.614426,-33.440198
+622,Escuela Básica Providencia,-70.6179,-33.432148
+623,Colegio Tecnico Portezuelo,-70.608329,-33.43305
+624,Colegio Kendal English School,-70.58787,-33.434279
+625,Escuela Básica Saint Paul Montessori Sch,-70.587449,-33.422152
+626,Escuela Básica La Villete,-70.587765,-33.421885
+627,Escuela Especial Siilabas,-70.557083,-33.482296
+628,Centro Educ. Diego de Almagro,-70.564272,-33.484121
+629,Colegio De Adultos Antu - Anay,-70.569349,-33.472368
+630,Escuela Especial Particular Lo Hermida,-70.569452,-33.472446
+631,Centro Educacional De Adultos Americo Ve,-70.565661,-33.468146
+632,Centro Educacional Américo Vespucio,-70.565312,-33.467947
+633,Escuela Basica Martinez De Rozas,-70.563942,-33.474216
+634,Centro Innovativo La Puerta de Peñalolén,-70.560356,-33.468395
+635,Colegio Alcantara De Los Altos De Peñalolén,-70.539636,-33.476254
+636,Colegio Monteverde,-70.549443,-33.473256
+637,Colegio Altamira - Adultos,-70.537826,-33.473085
+638,Escuela Basica San Jose Obrero,-70.534486,-33.471768
+639,Centro Educ. Fundacion Paula Jaraquemada,-70.536354,-33.475066
+640,Escuela Especial Tralen,-70.53851,-33.464621
+641,Instituto Nacional de Rehabilitación Pedro Aguirre Cerda (INRPAC),-70.569868,-33.459538
+642,Colegio Rubén Dario,-70.568598,-33.454132
+643,Escuela Básica Hermanas del Niño Jesús,-70.571744,-33.4584
+644,Escuela Particular Antinil,-70.556522,-33.461042
+645,Escuela Especial Niños de La Reina,-70.561921,-33.457836
+646,Colegio Santiago Evangelista,-70.565435,-33.450287
+647,Escuela Especial J. Perello,-70.572095,-33.446746
+648,Escuela Palestina,-70.564138,-33.448881
+649,Escuela Especial Sol y Luna,-70.552808,-33.454805
+650,Escuela Especial Cail,-70.543188,-33.463765
+651,Escuela Especial Puerta del Sol de la Reina,-70.55391,-33.462467
+652,Escuela Básica Yangtse,-70.549853,-33.450717
+653,Colegio Montahue de Peñalolén,-70.529749,-33.485609
+654,Escuela Especial de Peñalolén,-70.525674,-33.473036
+655,Centro Educacional Valle Hermoso,-70.531404,-33.469797
+656,Colegio Concordia,-70.57196,-33.425879
+657,Colegio Quimay,-70.572822,-33.425508
+658,Colegio Tecnico Hoteleria y Gastronomia Achiga Comeduc,-70.558909,-33.421731
+659,Anexo Nr.2 Creces,-70.560933,-33.424208
+660,Colegio Creces,-70.561723,-33.424348
+661,Escuela Especial Horizonte Manquehue,-70.564058,-33.42237
+662,Jardín Infantil Marco Polo,-70.569619,-33.41897
+663,Escuela Básica Rembrandt,-70.574672,-33.413138
+664,Del Carmen College,-70.559486,-33.412493
+665,Colegio Nuestra Señora del Rosario Las Condes,-70.56112,-33.405804
+666,Escuela Especial Bauliruriru,-70.541224,-33.410458
+667,Escuela Especial Credere,-70.546676,-33.404661
+668,Escuela Básica Lo Boza,-70.761094,-33.385443
+669,Escuela Básica Municipal Pucará de Lasana,-70.727328,-33.377581
+670,Centro Educacion De Adultos Ceduca,-70.735024,-33.368659
+671,Escuela Especial Palomar Quilicura,-70.721745,-33.366321
+672,Colegio Libertador San Martín,-70.674514,-33.391024
+673,Escuela Básica Unión Latinoamericana,-70.668117,-33.391159
+674,Escuela Básica Zoltan Dienes,-70.664238,-33.388229
+675,Escuela Particular Hermanas Agazzi,-70.674101,-33.391179
+676,Escuela Especial San Nicolás de Belén,-70.680405,-33.383806
+677,Escuela Básica San Mateo School de Conchalí,-70.676937,-33.378239
+678,Escuela Especial Ruth de Conchalí,-70.672565,-33.387908
+679,Escuela Especial Las Carmelias de Concha,-70.670537,-33.382459
+680,Colegio de Adultos Carelmapu de Conchalí,-70.669207,-33.383409
+681,Escuela Básica Isabel González Cares,-70.671076,-33.384218
+682,Escuela de Párvulos Rayito de Luz,-70.671317,-33.383749
+683,Escuela Particular Blue Bell,-70.669427,-33.385444
+684,Escuela Básica Andrés Alberto,-70.688156,-33.368089
+685,Escuela Básica Trupam,-70.676557,-33.375079
+686,Escuela Especial Bella Acuarela,-70.677977,-33.369799
+687,Liceo Almirante Riveros,-70.682107,-33.373852
+688,Escuela Especial Growing School,-70.671496,-33.376794
+689,Escuela Particular Parque Asunción,-70.679978,-33.371869
+690,Escuela Básica Brunnenweg,-70.671803,-33.356806
+691,Escuela de Párvulos y Especial Pin-Pin Serafín,-70.647958,-33.394629
+692,Escuela de Lenguaje San Vicente de Paul,-70.663937,-33.394894
+693,Escuela Especial Semillita de Recoleta,-70.648471,-33.388346
+694,Escuela Básica N°953 José Artigas,-70.642825,-33.388592
+695,Escuela Básica Santo Domingo,-70.652657,-33.395555
+696,Escuela Especial Crecer,-70.643669,-33.387279
+697,Escuela Básica Particular Brígida Walker,-70.649197,-33.381692
+698,Escuela de Lenguaje Mercedes,-70.62746,-33.396546
+699,Liceo Presidente Arturo Alessandri-Diurno,-70.625448,-33.395488
+700,Escuela Especial Particular La Piramide,-70.638434,-33.392593
+701,Escuela Especial Trigal de Huechuraba,-70.631363,-33.374813
+702,Centro de Trastornos del Lenguaje,-70.636408,-33.367941
+703,Liceo María Luisa Bombal,-70.579823,-33.388113
+704,Colegio San Miguel Arcángel,-70.532804,-33.388228
+705,Colegio The Casbor School,-70.544729,-33.398318
+706,Colegio Nuestra Senora de Loreto,-70.508376,-33.379342
+707,Colegio Bertait College,-70.517075,-33.366109
+708,Colegio Saint Andrew,-70.499697,-33.37428
+709,Liceo Estados Americanos,-70.50556,-33.358438
+710,Instituto Fermín Vivaceta,-70.505651,-33.358241
+711,Complejo Educ.Eduardo Cuevas Valdes,-70.504405,-33.359911
+712,Colegio San José de Lo Barnechea,-70.502736,-33.361119
+713,Escuela de Lenguaje San Andrés,-70.505926,-33.35473
+714,Escuela Especial Nuevo Horizonte,-70.509186,-33.36255
+715,Escuela Básica San Juan de Kronstadt,-70.471207,-33.34455
+716,Colegio Anglo American International School,-70.480477,-33.354609
+717,Escuela Colegio York,-70.573483,-33.465638
+718,Escuela Especial Camino A Belen Nº 2,-70.689662,-33.359104
+719,Escuela Básica Alvaro Covarrubias A. Ane,-70.658256,-33.402694
+720,Escuela Especial de Lenguaje Dame la Mano,-70.663303,-33.575455
+721,El Embrujo,-70.632462,-33.441546
+722,Colegio Maison de L'Enfance,-70.534958,-33.483275
+723,Jardón O'Clock,-70.664201,-33.443082
+724,Escuela,-70.661408,-33.445576
+725,Escuela Especial ALTAZOR,-70.693305,-33.469925
+726,Centro Educacional Santa Clara,-70.656918,-33.521017
+727,ESCSERV,-70.535331,-33.445821
+728,Preuniversitario Pedro de Valdivia,-70.645452,-33.422896
+729,Escuela Especial Reina María,-70.674135,-33.396818
+730,Learning Time with Shaun & Timmy,-70.593112,-33.399571
+731,John John Junior High School,-70.61268,-33.447009
+732,Colegio María Jesús,-70.614296,-33.445938
+733,Academia de Emprendimiento,-70.758595,-33.511792
+734,Instituto de Estudios Avanzados (IDEA),-70.622226,-33.43132
+735,Language Enterprise,-70.624787,-33.434607
+736,Escuela de Filosofia,-70.589944,-33.455621
+737,Kumon,-70.582211,-33.417823
+738,Academia Kensai,-70.572486,-33.537163
+739,ESCUELA DE INGLÉS - John O'Shea,-70.661558,-33.562748
+740,Clases de Inglés - John O'Shea,-70.661488,-33.562738
+741,Colegio Santa Teresita del Niño Jesús,-70.66717,-33.435974
+742,Jardín Infantil Pasos de Pingüino,-70.642958,-33.540307
+743,Jardín Infantil Baby School,-70.656068,-33.498802
+744,Liceo Industrial A-20 Eliodoro García Zegers,-70.6629,-33.437071
+745,escuela de musica metodo suzuki,-70.680847,-33.351869
+746,Escuela de conductores PETRINOVIC,-70.600371,-33.438298
+747,Artebianca,-70.599613,-33.458045
+748,Colegio Santa Gema Galgani,-70.599677,-33.44926
+749,Gimnasio Liceo Madre Vicencia,-70.708425,-33.463523
+750,Escuela de Suboficiales del Ejército de Chile,-70.832854,-33.49935
+751,Liceo Industrial de Recoleta,-70.643791,-33.401565
+752,Escuela San Luis del Bosque,-70.685585,-33.547667
+753,Euskaltegi,-70.632907,-33.448272
+754,Escuela arte danza,-70.61355,-33.451121
+755,Liceo Poeta Vicente Huidobro,-70.747151,-33.366704
+756,Escuela Básica República de Haití,-70.651719,-33.474867
+757,Instituto de Enseñanza Media Claudio Matte,-70.649643,-33.474769
+758,Escuela Popular Espacio Kutral,-70.666702,-33.565244
+759,Escuela República Oriental del Uruguay,-70.640433,-33.449917
+760,Liceo Estación Central,-70.698781,-33.456564
+761,Escuela Santiago de Chile,-70.648079,-33.460934
+762,Liceo Municipal Metropolitano De Adultos,-70.637031,-33.462818
+763,Escuela Republica El Libano,-70.659165,-33.472658
+764,Liceo Doctor Humberto Maturana Romesin,-70.64412,-33.460597
+765,Instituto Comercial Pitágoras,-70.655777,-33.422746
+766,Liceo de Adultos Estación Central,-70.698087,-33.455882
+767,Liceo Alto Palena,-70.676028,-33.445606
+768,Colegio Wunman,-70.639969,-33.448377
+769,Liceo Politécnico Sara Blinder Dargoltz,-70.648368,-33.467759
+770,Instituto Comercial Particular Libertador Bernardo O'Higgins,-70.654341,-33.425623
+771,Escuela Particular Victoria Prieto,-70.675457,-33.445077
+772,Escuela Particular Maria Goretti,-70.689138,-33.46864
+773,Escuela Particular Juan Pablo I,-70.65959,-33.412428
+774,Escuela Básica N°1319 David Matarasso 3,-70.662232,-33.433485
+775,Escuela Particular Especial Aloa,-70.671482,-33.392539
+776,Escuela Especial N° 2430 San Alberto Hurtado,-70.66384,-33.445588
+777,Escuela de Párvulos San Esteban,-70.683318,-33.489848
+778,Escuela Particular Divina María,-70.672144,-33.436035
+779,Escuela Manuel Montt,-70.651031,-33.465697
+780,Escuela Básica Santa Bernardita,-70.631516,-33.466178
+781,Colegio Inmaculada Concepción,-70.593962,-33.402764
+782,Colegio San Juan de Kronstadt,-70.474447,-33.349118
+783,Camino El Refugio del Arrayán,-70.481662,-33.356258
+784,Colegio Dalcahue,-70.544867,-33.398769
+785,Colegio Craighouse,-70.571446,-33.314499
+786,Escuela de Lenguaje Abelardo Iturriaga Jamett,-70.612121,-33.434136
+787,Colegio Josefino Santisima Trinidad,-70.619033,-33.435847
+788,Escuela Particular Elvira Errazuriz,-70.630856,-33.450462
+789,Escuela Básica N°280 Asociación Montessori,-70.627752,-33.45111
+790,Escuela Diferencial Municipal Amapolas,-70.580292,-33.440248
+791,Escuela Particular Especial Ceintrale,-70.602078,-33.44971
+792,Escuela Particular Santa Victoria,-70.569618,-33.461904
+793,Escuela Basica Martinez De Rozas,-70.564238,-33.474891
+794,Colegio Santa Margarita De Escocia,-70.626983,-33.450853
+795,Escuela San Jose Obrero de las Siervas de San Jose,-70.534496,-33.472324
+796,Escuela Particular Lumen Viae,-70.58498,-33.505841
+797,Colegio Particular Jorge Prieto Letelier,-70.564212,-33.507559
+798,Escuela Particular Marta Brunet,-70.60771,-33.504928
+799,Taller Diferencial Dr. Alfonso Asenjo G.,-70.626785,-33.450824
+800,Escuela Particular Santiago De Chile,-70.578985,-33.510314
+801,Colegio Particular Numero Dos De Nuñoa,-70.579079,-33.469881
+802,Colegio Divina Pastora,-70.605384,-33.459257
+803,Escuela República Dominicana,-70.601792,-33.5323
+804,Escuela Cataluña,-70.609579,-33.54783
+805,Escuela Áreas Verdes,-70.600366,-33.513449
+806,Escuela Villa Unidas,-70.606889,-33.52784
+807,Colegio Santa Patricia De La Florida,-70.596041,-33.567285
+808,Escuela Básica y Especial Andrés Rey,-70.59946,-33.524808
+809,Escuela Especial Particular N°902 Instituto Vicuña Mackenna,-70.585667,-33.556328
+810,Escuela De Párvulos N°1136 The Red Garden,-70.587295,-33.560855
+811,Escuela Especial Los Cedros Del Libano,-70.652719,-33.485339
+812,Liceo Saint Patrick's School,-70.655144,-33.49882
+813,Inst. Regional de Educación Adultos San Miguel,-70.656442,-33.489337
+814,Liceo Comercial Javiera y José Luis Carrera N1,-70.638081,-33.516588
+815,Escuela Educacional Instituto de Madrid,-70.647532,-33.479887
+816,Colegio Polivalente Adventista Santiago Sur,-70.628695,-33.496581
+817,Escuela Hogar De Ciegos Santa Lucia,-70.653675,-33.523128
+818,Escuela Particular La Raíz Y La Espiga,-70.64524,-33.515722
+819,Colegio King's School,-70.647395,-33.508066
+820,Colegio General Estanislao Del Canto,-70.597274,-33.54716
+821,Escuela de Lenguaje Ecológica Andalen,-70.661344,-33.548677
+822,Escuela Especial de Adultos,-70.633335,-33.549012
+823,Escuela Especial Pandy,-70.797422,-33.541495
+824,"Escuela de Lenguaje PEWUNGUEN, tiempos de brotes",-70.554474,-33.482794
+825,Escuela Básica Óscar Salinas,-70.615748,-33.586291
+826,Escuela Básica Álas de Águila,-70.636701,-33.52066
+827,Escuela Especial María Gabriela,-70.690338,-33.462013
+828,Escuela Especial Diferencial Nuevo Amanecer,-70.692602,-33.424836
+829,CEIA Aprender,-70.68027,-33.515608
+830,Liceo Polivalente Ministro Abdón Cifuentes Espinoza,-70.654517,-33.527357
+831,Escuela Especial de Lenguaje Omilen Antu,-70.691401,-33.371448
+832,Escuela Especial de Lenguaje KAORY,-70.698239,-33.421779
+833,Escuela Especial Las Pepas,-70.596352,-33.560554
+834,Escuela Básica Salomón Sack,-70.685402,-33.516132
+835,Rosa Marckmann de González,-70.654092,-33.53449
+836,Escuela Especial Manuel Rodriguez,-70.760348,-33.498986
+837,Escuela Básica Particular N°171 Galvarino,-70.650574,-33.539628
+838,Escuela Especial de Lenguaje Mis Pequeños Tesoros,-70.787886,-33.499995
+839,Escuela Especial Huépil,-70.655797,-33.490381
+840,Escuela Especial de Lenguaje camino de vida,-70.765699,-33.439448
+841,Escuela Especial Santa Luisa,-70.709128,-33.421528
+842,Escuela Especial de Lenguaje Kumelen,-70.72253,-33.366507
+843,Escuela de Párvulos y Especial Eusebio Lillo,-70.564564,-33.561573
+844,Escuela Especial de Lenguaje Nova Aurora,-70.734423,-33.472613
+845,Escuela de Párvulos Los duendecitos II,-70.618502,-33.554811
+846,Escuela Especial de Lenguaje San Benito,-70.755003,-33.499951
+847,Escuela Particular Los Capullitos,-70.65547,-33.525179
+848,Escuela Especial de Lenguaje Con Agua del Cielo,-70.653513,-33.502486
+849,Escuela Especial de Lenguaje Vicuña,-70.720522,-33.434554
+850,Escuela de Párvulos Exploradores del Mundo,-70.782171,-33.567706
+851,Escuela Especial DAMASQUITO,-70.698368,-33.466482
+852,Escuela de Lenguaje Arcoiris de Palabras,-70.583477,-33.47969
+853,Escuela Especial El Águila y el Roble,-70.590211,-33.535889
+854,Colegio HIGHLANDS MONTESSORI SCHOOL OF Santiago,-70.537745,-33.500201
+855,Colegio SanTA SOFIA,-70.624798,-33.56193
+856,La NONI Escuela de Párvulos Y Lenguaje,-70.683685,-33.569628
+857,Escuela de Lenguaje San Expedito,-70.726585,-33.443666
+858,Escuela Especial Mi Familia Educa,-70.72523,-33.361675
+859,Escuela de Lenguaje Nuestro Horizonte,-70.696149,-33.416474
+860,Escuela Especial ATRAVIA,-70.58938,-33.536853
+861,Escuela Hablando Sin Parar,-70.678119,-33.560254
+862,Escuela de Lenguaje HELLO CHILDREN,-70.729951,-33.466716
+863,Escuela de Lenguaje CHILE,-70.641496,-33.534155
+864,Escuela Francisco Garcia Huidrobro,-70.703844,-33.451395
+865,Escuela Particular José Joaquín Pérez,-70.705848,-33.433067
+866,Escuela Especial Magic School,-70.58743,-33.480106
+867,Escuela Especial Alta Maipú,-70.750721,-33.5041
+868,Escuela Especial Mi Club Rymai,-70.630466,-33.553404
+869,Escuela Especial Mis Primeros Pasitos,-70.645249,-33.532386
+870,Escuela Especial Nᵒ2394 Tierra del Fuego,-70.700054,-33.415598
+871,Escuela Nueva Alborada,-70.688233,-33.368227
+872,Escuela de Lenguaje Sembrando Palabras,-70.547716,-33.472123
+873,ESC PARV Nº2400 OASIS de STA. María,-70.777651,-33.488695
+874,Escuela de Lenguaje AMUILLAN,-70.766812,-33.455928
+875,Centro de Rehabilitación COANIQUEM - Santiago,-70.748979,-33.436892
+876,Escuela Especial The Almond School,-70.644023,-33.559491
+877,Escuela Especial Entre Peques,-70.730609,-33.352486
+878,Escuela de Párvulos Rayito de Sol,-70.65597,-33.511349
+879,Escuela Especial Licancura,-70.593208,-33.554554
+880,Escuela Especial El Castillo Encantado,-70.722981,-33.425367
+881,Escuela Básica Particular N°811 Doctora Victoria Garcia,-70.730298,-33.4511
+882,Escuela Industrial Pudahuel,-70.751342,-33.44453
+883,Escuela Especial 2411 Tesoritos,-70.794064,-33.527404
+884,Escuela Básica N°878 Los Acacios,-70.692028,-33.407301
+885,Escuela Especial Elefante Melodia,-70.623457,-33.516496
+886,Escuela Especial Bambini Insieme,-70.64868,-33.492067
+887,Escuela Especial de Lenguaje Nuevo Sol,-70.742287,-33.489357
+888,Escuela Especial Tagore,-70.788166,-33.528174
+889,Centro Vitamina Plaza Egaña,-70.568442,-33.45271
+890,Escuela Especial y de Párvulos hormiguita 2,-70.663216,-33.517583
+891,Centro Vitamina San Francisco,-70.646996,-33.444963
+892,Centro Vitamina Estación Central,-70.683472,-33.453044
+893,Jardín infantil Montessori Nido de Sientecolores,-70.601882,-33.458447
+894,Jardín Infantil El Rincón de los Sueños,-70.661686,-33.496066
+895,Jardín Infantil Carita de Luna,-70.707386,-33.455836
+896,Escuela Victor Cuccuini,-70.644876,-33.426284
+897,Escuela Básica Likan-Antai,-70.664468,-33.376073
+898,Colegio Isabel Riquelme,-70.63142,-33.40376
+899,Escuela Particular Ruth,-70.661168,-33.377167
+900,Escuela Particular Latinoamericana,-70.667688,-33.39398
+901,Colegio Juan Bautista Durán,-70.6917,-33.573653
+902,Escuela Marcial Martínez de Ferrari,-70.687237,-33.570019
+903,Escuela Especial y de Párvulos Petit Prince,-70.65584,-33.54301
+904,Escuela El Volantín,-70.581013,-33.508707
+905,Escuela de Lenguaje Basilea,-70.588399,-33.562623
+906,Escuela Especial Carnaval,-70.782782,-33.563319
+907,Escuela Especial N° 2429 Peumayen,-70.574817,-33.519736
+908,Escuela Especial Parapeques,-70.644513,-33.536308
+909,Escuela de Lenguaje Aprendamos Juntos,-70.654702,-33.533626
+910,Colegio Paulo Freire,-70.655954,-33.497612
+911,Escuela Aitue,-70.690386,-33.472667
+912,Escuela de Lenguaje Los Músicos de Bremen,-70.642599,-33.558154
+913,Escuela de Lenguaje Leonardo Da Vinci Limitada,-70.669948,-33.344215
+914,Escuela Ecológica Mapu Lihuen,-70.666459,-33.506743
+915,Escuela Especial Arcoiris,-70.629794,-33.620672
+916,Escuela Especial Somos Estrellitas,-70.594287,-33.552189
+917,Escuela de Lenguaje Las Flores,-70.849024,-33.452882
+918,Escuela de Lenguaje de la Merced,-70.675404,-33.436954
+919,Escuela de Lenguaje Petricor,-70.745444,-33.399476
+920,Escuela de Lenguaje Pucalán,-70.697844,-33.399064
+921,Escuela de Lenguaje The Almond School II,-70.655764,-33.5762
+922,Escuela Especial Crea,-70.704626,-33.453111
+923,Escuela de Lenguaje Tu Arcoiris,-70.614446,-33.540436
+924,Escuela Nueva Alboreada,-70.688156,-33.368463
+925,Escuela Básica Ejercito de Salvación,-70.761298,-33.438111
+926,Escuela de Lenguaje Génesis,-70.688529,-33.500267
+927,Escuela de Párvulos Artistico Nuevo Sol,-70.569654,-33.562267
+928,Escuela Básica Albert Einstein,-70.646248,-33.406227
+929,Escuela Especial Particular Luna Nueva,-70.610621,-33.530607
+930,Colegio Particular San Nicolás de Maipu,-70.742249,-33.501923
+931,Colegio San Valentín de Maipú,-70.742195,-33.508409
+932,Colegio Instituto Tabancura Sede Las condes / Vitacura,-70.551132,-33.390342
+933,Escuela de Lenguaje Mis futuras Palabras,-70.76342,-33.526444
+934,Escuela Especial Margarita,-70.660776,-33.389777
+935,Escuela de Lenguaje Santa Emilia,-70.767259,-33.449906
+936,Escuela Diferencial Amulen,-70.736098,-33.403154
+937,Escuela Especial de Lenguaje Ángeles,-70.72306,-33.378906
+938,Escuela Kindergarten Altona,-70.567614,-33.393025
+939,Colegio Educar Adultos Recoleta,-70.657172,-33.402163
+940,Escuela Hospitalaria Padre Hurtado,-70.634407,-33.552629
+941,Escuela Hospitalaria Doctora Eloisa Diaz Insunza,-70.599874,-33.514144
+942,Jardín Infantil Los Ángelitos de Santiago,-70.640885,-33.456535
+943,Escuela Básica El Rey,-70.76958,-33.527153
+944,Escuela Especial Arcoiris del Bosque,-70.675169,-33.548446
+945,Colegio Metodista de Santiago,-70.647028,-33.467772
+946,Escuela Especial N 2489 San Miguel,-70.75107,-33.506084
+947,Centro de Educacion Diferencial Armonia,-70.658418,-33.512099
+948,Escuela Especial Eden de San Ramon,-70.637225,-33.547357
+949,Colegio Cristiano San Lucas,-70.71378,-33.410337
+950,Escuela de Párvulos El Olympo,-70.774904,-33.524389
+951,Escuela de Párvulos Juan Pablo I,-70.66058,-33.411674
+952,Escuela Básica Saint Phillip Of Nery,-70.693522,-33.532836
+953,Escuela Básica Particular The New School Anexo,-70.587234,-33.485707
+954,Escuela Especial Santa María de Renca,-70.703371,-33.405954
+955,Escuela de Párvulos Samorito,-70.588441,-33.515443
+956,Centro Educacional Adultos Americo Vespucio,-70.566671,-33.468642
+957,Escuela Quillahue,-70.579819,-33.547532
+958,Escuela Especial Guenipillan-Maipu,-70.778484,-33.526572
+959,Escuela de Párvulos ICHUAC,-70.727172,-33.503069
+960,Escuela Especial Padre Pío College,-70.716516,-33.429643
+961,Sociedad Educacional María Dominga Mazzarello,-70.655104,-33.55051
+962,Centro Educacional Rayén,-70.702088,-33.439406
+963,Colegio Emus,-70.559833,-33.399246
+964,Escuela Juanita Fernández Solar,-70.760709,-33.457786
+965,Escuela Básica Casa Azul,-70.620218,-33.524037
+966,Colegio Divina Pastora de Jesús,-70.698044,-33.421832
+967,Escuela Alexander Montessori,-70.553619,-33.395678
+968,Escuela Especial Pudahuel Norte,-70.760981,-33.428028
+969,Liceo de Adultos Fermin Vivaceta,-70.661674,-33.433652
+970,Instituto Tabancura - Sede Providencia,-70.60776,-33.438064
+971,Colegio Padre Chaminade,-70.577379,-33.560814
+972,SaLa Cuna y Jardín Infantil Institución Sweet,-70.647872,-33.468366
+973,Escuela de Párvulos Gentecita,-70.655496,-33.499083
+974,Colegio Sister Venerance,-70.750545,-33.50714
+975,Colegio Ashell English College San Miguel,-70.654409,-33.498004
+976,Colegio Los Ángeles Santiago,-70.654749,-33.506264
+977,Colegio altamira adultos,-70.53798,-33.478495
+978,SaLa Cuna y Jardín Infantil Caracol,-70.767196,-33.530069
+979,Colegio Extremadura,-70.578243,-33.388897
+980,Escuela de las Artes y la Tecnologia de Maipú,-70.724371,-33.511534
+981,Escuela de Lenguaje Ralui,-70.638395,-33.456249
+982,Escuela Especial Capullitos de Sol,-70.603814,-33.491141
+983,Escuela Especial de Lenguaje Amanecer de La Granja,-70.62768,-33.543978
+984,Escuela de Párvulos Phillips Garden,-70.605164,-33.527467
+985,Escuela de Lenguaje Santa Rita de Casia,-70.725737,-33.418507
+986,Colegio de adultos Carelmapu,-70.671114,-33.38416
+987,Escuela Especial Mirador Azul,-70.603915,-33.512552
+988,Escuela de Párvulos Parque O’Higgins,-70.658384,-33.468168
+989,Escuela de Párvulos Camino de Vida,-70.760837,-33.487374
+990,Escuela Especial Sol de la Reina,-70.553622,-33.462012
+991,Escuela de Párvulos OESTE,-70.709105,-33.515061
+992,Liceo de Adultos Hernando de Magallanes,-70.599651,-33.530901
+993,Escuela Nuestra Señora de Covadonga,-70.607217,-33.518081
+994,Colegio Mounier,-70.574645,-33.413386
+995,Jardín Infantil Los Pirinchos,-70.70851,-33.466285
+996,Centro de Educación de Adultos Bernardo O'Higgins de Maipú,-70.747247,-33.508828
+997,Liceo José de San Martin,-70.653212,-33.456049
+998,Escuela Especial Diversidad,-70.564951,-33.521903
+999,Escuela Especial San Clemente de Huechuraba,-70.670801,-33.339721
+1000,Escuela Especial Antobel,-70.585374,-33.549103
+1001,Liceo De Adultos Herbert Vargas Wallis,-70.658722,-33.473635
+1002,Escuela Especial Niño de Jesús San Joaquín,-70.628124,-33.502356
+1003,Colegio de Adultos Antu Anay,-70.580116,-33.563362
+1004,Escuela de Párvulos Kuky,-70.651694,-33.537966
+1005,Liceo Manuel Bulnes de Santiago,-70.668697,-33.442874
+1006,Colegio Echaurren,-70.716249,-33.475279
+1007,Escuela Especial de Lenguaje Antü Küyen,-70.70709,-33.513527
+1008,Colegio antuquenu andino,-70.537447,-33.526946
+1009,Jardín Infantil CarameLos de Luz,-70.579815,-33.45593
+1010,Escuela Especial de Lenguaje Peumayén,-70.764302,-33.509233
+1011,Escuela de Párvulos y Lenguaje Adrianna Berzins,-70.78494,-33.558111
+1012,Escuela Especial Mi Mundo de Ñuñoa,-70.624118,-33.456886
+1013,Los Duendecitos de la Granja,-70.618653,-33.555169
+1014,Escuela Básica Ejército de Salvación,-70.67726,-33.443867
+1015,Escuela de Párvulos Andalue,-70.61777,-33.510925
+1016,Escuela Especial Antulaf,-70.678976,-33.535618
+1017,Escuela San Martín de Porres,-70.732212,-33.421061
+1018,Escuela de Lenguaje Millarahue,-70.63326,-33.360754
+1019,Escuela Profesor Félix Álvarez,-70.710385,-33.437523
+1020,Escuela Particular San Lazaro,-70.66116,-33.454349
+1021,Escuela Especial Niño Jesus de la Granja,-70.618,-33.552111
+1022,Escuela De Lenguaje Gabriela Rubio,-70.65978,-33.530533
+1023,Escuela de lenguaje San Antonio,-70.734539,-33.452018
+1024,Colegio de adultos los libertadores de Maipú,-70.752174,-33.499709
+1025,Liceo Aleman De Santiago,-70.636643,-33.43331
+1026,Colegio Luis Enrique izquierdo,-70.661333,-33.4532
+1027,Escuela Especial Santa Blanca,-70.506564,-33.358366
+1028,Escuela Básica Antonio Borquez Solar,-70.643783,-33.456808
+1029,Escuela Básica Albert Schweitzer,-70.687712,-33.457063
+1030,Escuela De Parvulos Pelusin,-70.665751,-33.451973
+1031,Escuela De Párvulos El Canelo De El Bosque,-70.663754,-33.555852
+1032,Escuela de Párvulos Enrique Mac Iver,-70.688814,-33.457845
+1033,ESCUELA DE PARVULOS Y ESPECIAL SAN FRANCISCO,-70.771541,-33.496652
+1034,Escuela de lenguaje Vivan los Niños,-70.635607,-33.61665
+1035,Escuela de Párvulos Fantasías,-70.7848,-33.53982
+1036,Escuela especial Nuestras Huellas,-70.599918,-33.463557
+1037,Colegio San Patricio,-70.558386,-33.421225
+1038,Colegio Lo Castillo,-70.499746,-33.373729
+1039,Escuela de Lenguaje Los Angelitos Felices,-70.647798,-33.385557
+1040,Escuela especial de lenguaje Malen,-70.525998,-33.476721
+1041,Colegio Padre Álvaro Lavín,-70.763971,-33.498447
+1042,Escuela Especial Nido de Palabras,-70.531775,-33.422228
+1043,Escuela Especial Jesus Angrel Gazo,-70.722031,-33.399634
+1044,Escuela de Lenguaje Antu Mawen,-70.76777,-33.45443
+1045,Escuela Especial Eluney,-70.708856,-33.47244
+1046,Escuela Especial de Lenguaje Ventanal,-70.75596,-33.518619
+1047,Escuela especial mi mundo en palabras de maipú,-70.769309,-33.54753
+1048,Escuela Especial El Arca de los Niños,-70.694863,-33.531713
+1049,Escuela de Lenguaje América,-70.633053,-33.541989
+1050,Colegio La Maisonnette,-70.571454,-33.381022
+1051,Escuela Balipeques,-70.698888,-33.571711
+1052,Escuela Especial el Arca de los Niños,-70.578379,-33.562856
+1053,Escuela Básica Las Carmelitas De Las Condes,-70.558672,-33.406207
+1054,Sociedad Educacional Luz de Esperanza,-70.635339,-33.513781
+1055,Escuela de Lenguaje Los Clarines,-70.607275,-33.543085
+1056,Escuela Especial La Morenita,-70.663214,-33.562265
+1057,Escuela Especial de Lenguaje Lucero,-70.712666,-33.364106
+1058,Escuela de Lenguaje Nueva Esperanza,-70.785277,-33.534462
+1059,Escuela Básica San Javier del Bosque,-70.669727,-33.545786
+1060,Escuela Especial Mandarina,-70.599937,-33.565501
+1061,Escuela Especial de Lenguaje San Gabriel,-70.717266,-33.478059
+1062,Escuela Especial Eniteo Creaciones,-70.561502,-33.479256
+1063,Escuela Básica Cóndores,-70.671192,-33.37685
+1064,Escuela Especial Nuevo Mundo PAC,-70.6741,-33.505663
+1065,Sociedad Educacional Jerusalén,-70.698828,-33.415069
+1066,Escuela Especial Magos de Renca,-70.71343,-33.403498
+1067,Escuela De Lenguaje Mis Magicas Palabras,-70.708609,-33.403176
+1068,Colegio Queen Victory College,-70.617519,-33.440555
+1069,Escuela De Parvulos N°730,-70.61918,-33.434535
+1070,Escuela de Párvulos n.º 1198 House Garden,-70.593602,-33.427712
+1071,Centro Educacional Omega,-70.622266,-33.442644
+1072,Escuela Especial Instituto Bertolo,-70.621953,-33.437269
+1073,Colegio Instituto Pascal,-70.628354,-33.440714
+1074,Colegio Granville's Collegue,-70.619275,-33.439594
+1075,Colegio Andalican,-70.613397,-33.440968
+1076,Escuela Basica Santa Laura,-70.561586,-33.445271
+1077,Escuela de lenguaje Sonsoles,-70.787785,-33.563464
+1078,Escuela Premilitar Héroes de La Concepción,-70.656718,-33.539445
+1079,Colegio de adultos Altazol de Santiago,-70.665513,-33.450879
+1080,Escuela de lenguaje Tempus,-70.727305,-33.470939
+1081,Escuela de lenguaje La Davilita,-70.679803,-33.504456
+1082,Escuela Basica Farmhouse School,-70.53939,-33.445578
+1083,Escuela especial el rincon de Josefina,-70.723002,-33.397241
+1084,Escuela Particular El Progreso Luz y Esperanza,-70.526418,-33.470961
+1085,Colegio Jesualdo,-70.589107,-33.458484
+1086,Escuela Básica Fray Luis De Granada,-70.580367,-33.44888
+1087,Escuela De Parvulos Aserrin,-70.5742,-33.447777
+1088,Escuela especial pioneritos,-70.651988,-33.559966
+1089,Escuela Basica Columbia,-70.575169,-33.523294
+1090,Colegio Inglaterra,-70.607683,-33.512234
+1091,Escuela Basica Ventura Maturana Barahona,-70.614662,-33.537254
+1092,Escuela Básica Salomón Sack,-70.688099,-33.519774
+1093,Escuela Básica My Garden School Portales,-70.721492,-33.444878
+1094,Escuela Cristian And Caren School II,-70.721657,-33.429931
+1095,Escuela Violeta Parra,-70.752772,-33.419551
+1096,Escuela Especial Luis Sembrador,-70.695966,-33.515593
+1097,Escuela Francisco Ochagavía Hurtado,-70.764876,-33.442462
+1098,Colegio Lord Cochrane,-70.65362,-33.459743
+1099,Colegio Metodista,-70.647534,-33.468285
+1100,Escuela Especial Particular Rayito De Luz,-70.671481,-33.384254
+1101,Colegio Particular de Adultos Yanquiray,-70.668807,-33.444103
+1102,Escuela Premilitar Internacional De Líderes,-70.756207,-33.505351
+1103,Escuela de Párvulos Tribilin,-70.698474,-33.468802
+1104,Escuela Particular N°333 el Ángel,-70.629696,-33.496232
+1105,Escuela Basica N°1226 Pepita,-70.592484,-33.513141
+1106,Escuela De Lenguaje Cecla,-70.656758,-33.534533
+1107,Jardin infantil Pumanque,-70.553606,-33.403809
+1108,Colegio El Roble,-70.610418,-33.458555
+1109,Escuela del Cariño IX San Miguel,-70.664085,-33.511585
+1110,Escuela Especial Tamarugal,-70.695228,-33.513657
+1111,Colegio Especial De Trastornos del Lenguaje nazareno,-70.595533,-33.499504
+1112,Colegio Batalla de la Concepción,-70.668685,-33.580871
+1113,Colegio Hospitalario Renoval,-70.61674,-33.432299
+1114,Colegio Hospitalario Clinica INDISA,-70.618479,-33.421367
+1115,Escuela Ocampo,-70.650438,-33.470232
+1116,Colegio Micael,-70.540578,-33.445929
+1117,Colegio Industrial Vasco Nuñez De Balboa,-70.671077,-33.448386
+1118,Escuela Industrial Particular Lautaro,-70.655319,-33.499114
+1119,Instituto para Adultos Jacques Cousteau,-70.786094,-33.51643
+1120,Colegio EducaAdultos,-70.667259,-33.37623
+1121,Escuela de Lenguaje Stella Maris,-70.611972,-33.460629
+1122,Escuela de Lenguaje Santa Teresa de Jesús,-70.739314,-33.46374
+1123,Escuela Especial Marta y Berta,-70.603056,-33.539417
+1124,Escuela Especial Palomar de Quilicura,-70.721771,-33.366847
+1125,Escuela Especial Virgen de las Penas,-70.671441,-33.474107
+1126,Escuela de Lenguaje Capullito,-70.685226,-33.575322
+1127,Escuela Especial Reyes de España,-70.713827,-33.431681
+1128,Escuela Especial Arcángel Gabriel,-70.666006,-33.490998
+1129,Escuela de Lenguaje Elías Canessa Vergara,-70.764441,-33.516226
+1130,Escuela de Parvulos Heidi Garden School,-70.634416,-33.518284
+1131,Escuela de Lenguaje y Párvulo Arrayán,-70.594987,-33.546796
+1132,Colegio Arzobispo Manuel Vicuña,-70.639816,-33.487341
+1133,Escuela Especial N° 2086 del Hospital Clínico Pontificia Universidad Católica de Chile,-70.640451,-33.442305
+1134,Escuela Básica De Adultos Cedea,-70.564042,-33.560269
+1135,Escuela de Párvulos Girasol,-70.748296,-33.468859
+1136,Escuela de Lenguaje Camila Binfa,-70.577489,-33.55332
+1137,Escuela de párvulos Burbujitas,-70.681159,-33.515872
+1138,Escuela Básica Namuncura,-70.736347,-33.406876
+1139,Escuela De Lenguaje PequeSol,-70.699658,-33.571168
+1140,Colegio Especial Hospitalario “Con todo el Corazón”,-70.614438,-33.429986
+1141,Escuela Especial De Lenguaje Anchimallen,-70.677416,-33.532838
+1142,Escuela Especial Cauquenes,-70.727825,-33.425683
+1143,Escuela Especial Vista Hermosa,-70.718994,-33.462834
+1144,Colegio Intectur,-70.678951,-33.43749
+1145,Escuela de Lenguaje la Granjita,-70.615556,-33.530392
+1146,Escuela Especial Nº 2339 Atravia,-70.668982,-33.532931
+1147,Escuela Especial Antillanca,-70.726101,-33.361346
+1148,Colegio Hospitalario Clínica Los Tiempos,-70.568721,-33.460074
+1149,Escuela Especial Laurita Vicuña,-70.67184,-33.418406
+1150,Colegio Hospitalario del Hospital Militar,-70.538135,-33.449729
+1151,Escuela Especial Integral de Carabineros,-70.656766,-33.437716
+1152,Escuela Waldorf Arreboles del Panul,-70.552347,-33.52599
+1153,Escuela Waldorf Gabriela Mistral,-70.525749,-33.38936
+1154,Colegio Alexander,-70.572412,-33.426239
+1155,Escuela Berta Molt,-70.536286,-33.484136
+1156,Colegio Particular Alma y Mente,-70.52921,-33.498748
+1157,Escuela Lenguaje Valle del Sol,-70.595116,-33.485799
+1158,Colegio El Carmen Teresiano I,-70.570577,-33.379594
+1159,Colegio Divina Pastora,-70.589637,-33.545832
+1160,Lincoln College,-70.568979,-33.544121
+1161,Colegio Subercaseaux College,-70.655414,-33.48009
+1162,Bicentenario College,-70.578945,-33.539407
+1163,Colegio Bradford School,-70.573043,-33.384469
+1164,Escuela Especial de Lenguaje Santa María,-70.735067,-33.370571
+1165,Colegio San Ignacio El Bosque,-70.594135,-33.43385
+1166,Colegio Cumbres,-70.503978,-33.394567
+1167,Colegio Alemán de Santiago (Sede Las Condes),-70.568826,-33.398587
+1168,Colegio San Nicolás de Myra,-70.504888,-33.393273
+1169,Colegio Scuola Italiana Vittorio Montiglio,-70.505165,-33.39811
+1170,Colegio Francisco De Asís,-70.508818,-33.391273
+1171,Colegio Pedro de Valdivia,-70.608003,-33.440693
+1172,Colegio Compañía de María Apoquindo,-70.565869,-33.409627
+1173,Liceo José Victorino Lastarria,-70.621147,-33.430513
+1174,The Grange School,-70.567899,-33.436948
+1175,Colegio Coronel Eleuterio Ramírez Molina,-70.536293,-33.460264
+1176,Colegio Tecnico Profesional Nocedal,-70.614658,-33.597243
+1177,Colegio de los Sagrados Corazones,-70.55014,-33.378729
+1178,Saint Gabriel's School,-70.592978,-33.427033
+1179,Colegio Santa Marta,-70.576221,-33.438622
+1180,Liceo República de Siria,-70.575085,-33.45574
+1181,Liceo Comercial Ñuñoa,-70.599453,-33.457067
+1182,Escuela Básica Laura Vicuña,-70.618968,-33.438311
+1183,Colegio de La Salle,-70.571656,-33.440996
+1184,Colegio Altamira,-70.537833,-33.479116
+1185,Colegio San Pedro Nolasco,-70.57319,-33.397498
+1186,Colegio Manquecura Ciudad de los Valles,-70.848853,-33.450499
+1187,Instituto Presidente Errázuriz,-70.589085,-33.419696
+1188,Saint George's College,-70.599192,-33.38354
+1189,Colegio Villa María Academy,-70.588991,-33.420997
+1190,Colegio Verbo Divino,-70.586125,-33.42134
+1191,Colegio Andrée English School,-70.551349,-33.440371
+1192,Colegio Lincoln International Academy,-70.51118,-33.369639
+1193,Colegio Los Andes de Vitacura,-70.527227,-33.375618
+1194,Colegio Parroquial Santa Rosa De Lo Barnechea,-70.5044,-33.361786
+1195,Colegio The Newland School,-70.534368,-33.36099
+1196,Colegio The Newland School,-70.532757,-33.360239
+1197,Fundación Cultural y Educacional Japonesa,-70.517836,-33.359674
+1198,Santiago College,-70.544634,-33.33959
+1199,Colegio Everest,-70.555193,-33.333268
+1200,Colegio Monte Tabor y Nazareth,-70.541075,-33.323816
+1201,Colegio Lo Barnechea bicentenario,-70.498836,-33.364417
+1202,Colegio Pedro De Valdivia Las Condes,-70.508043,-33.370714
+1203,The Southern Cross School,-70.505291,-33.371314
+1204,Colegio Redland School,-70.521061,-33.402201
+1205,Colegio del Sagrado Corazón de Apoquindo,-70.55051,-33.410514
+1206,Escuela Particular José Agustín Alfonso,-70.677705,-33.503064
+1207,Colegio San Juan Evangelista,-70.563392,-33.415705
+1208,Colegio Pedro de Valdivia,-70.575988,-33.492357
+1209,Colegio El Carmen Teresiano,-70.547862,-33.439307
+1210,Liceo Eugenia Maria De Hostos,-70.541849,-33.443394
+1211,Colegio La Abadía,-70.543563,-33.434612
+1212,Colegio San Leonardo Murialdo,-70.532603,-33.439026
+1213,Colegio Maimonides School,-70.484412,-33.361107
+1214,Colegio Etievan,-70.52875,-33.440873
+1215,Colegio Madrigal,-70.522862,-33.439786
+1216,Colegio Tabancura,-70.534817,-33.379457
+1217,Colegio Latino Cordillera,-70.55853,-33.512449
+1218,Liceo Politecnico Carmen Arriarán,-70.5866,-33.509247
+1219,Escuela Basica Regina Mundi,-70.58813,-33.492023
+1220,Colegio Santa Úrsula,-70.599022,-33.393357
+1221,Colegio San Miguel Arcángel,-70.533244,-33.388982
+1222,Colegio The Mayflower School,-70.505952,-33.34622
+1223,Colegio Francisco de Miranda,-70.570992,-33.467105
+1224,Centro Educacional Municipal San Joaquín,-70.627182,-33.510946
+1225,Escuela Básica Fray Camilo Henríquez,-70.624664,-33.505685
+1226,Centro Educional Horacio Aravena Andaur,-70.634586,-33.499703
+1227,Escuela Particular Laura Vicuña,-70.633002,-33.486941
+1228,Escuela Básica y Especial Su Santidad Juan XXIII,-70.632226,-33.489848
+1229,Escuela Básica Haydn,-70.617772,-33.508389
+1230,Liceo Industrial de San Miguel Agustín Edwards Ross,-70.632495,-33.505976
+1231,Colegio International San Estanislao Kostka Chile,-70.564795,-33.402713
+1232,Colegio San Francisco Del Alba,-70.536644,-33.403888
+1233,Colegio Los Alerces,-70.518448,-33.364064
+1234,Instituto Hebreo Doctor Chaim Weizmann,-70.508782,-33.368226
+1235,Liceo Leonardo Murialdo,-70.63989,-33.429293
+1236,Colegio Rudolf Steiner,-70.532711,-33.484492
+1237,Colegio San Agustín,-70.577899,-33.458346
+1238,Colegio Wolfgang Amadeus Mozart,-70.566486,-33.458611
+1239,Colegio Larraín,-70.565452,-33.453416
+1240,Instituto Superior de Comercio Eduardo Frei Montalva,-70.656596,-33.442235
+1241,Colegio Presidente Alessandri,-70.67745,-33.417816
+1242,Escuela Básica Nueva Zelandia,-70.671479,-33.421912
+1243,Liceo Polivalente A80 Presidente José Manuel Balmaceda,-70.669099,-33.418576
+1244,Colegio José Abelardo Núñez,-70.640413,-33.375318
+1245,Escuela Mater Dolorosa,-70.63978,-33.3754
+1246,Escuela Santiago De Guayaquil,-70.643415,-33.378488
+1247,Colegio Nuestra Señora María Inmaculada,-70.676006,-33.554569
+1248,Instituto La Salle,-70.566615,-33.54568
+1249,Colegio Pumahue,-70.662471,-33.357636
+1250,Colegio Michelangelo,-70.59707,-33.428511
+1251,Colegio Saint Gabriel's School,-70.585781,-33.432068
+1252,Complejo Educacional Maipú,-70.77467,-33.51722
+1253,Colegio Padres Dominicos,-70.643476,-33.424254
+1254,Colegio Santa María de Cervellón,-70.658304,-33.410768
+1255,Colegio Santa Teresa de Quilicura,-70.740043,-33.354769
+1256,Colegio San Sebastián de Quilicura,-70.753062,-33.362232
+1257,Complejo Educacional José Miguel Carrera,-70.733042,-33.368633
+1258,Escuela Básica Ana Frank,-70.737087,-33.356541
+1259,Colegio San Pedro de Quilicura,-70.738192,-33.359088
+1260,Colegio Melford College,-70.728936,-33.36163
+1261,Escuela Luis Cruz Martínez,-70.716163,-33.366589
+1262,Colegio San Alberto Hurtado,-70.7196,-33.370241
+1263,Escuela Allipén,-70.686332,-33.380709
+1264,Escuela Pedro Aguirre Cerda,-70.682812,-33.394355
+1265,Escuela Básica Cóndores de Plata,-70.718617,-33.493209
+1266,Escuela Cerrillos,-70.710442,-33.494286
+1267,Colegio Particular Mater Dei,-70.71193,-33.501024
+1268,Escuela Especial Divino Maestro,-70.727824,-33.496082
+1269,Liceo Polivalente Doctor Luis Vargas Salcedo,-70.731238,-33.498814
+1270,Liceo Municipal Nacional de Maipú,-70.792622,-33.518771
+1271,British Royal School,-70.527196,-33.451238
+1272,Escuela Básica Campos de Maipú-Cerrilos,-70.724043,-33.498722
+1273,Politécnico Alemán Albert Einstein,-70.719549,-33.497602
+1274,Coelgio Particular Especial Juan XXIII,-70.726233,-33.500519
+1275,Alianza Francesa - Lycée Antoine de Saint-Exupéry,-70.583222,-33.394288
+1276,Colegio Seminario Pontificio Menor,-70.553968,-33.406735
+1277,Colegio San José de Cerrillos,-70.717389,-33.501312
+1278,Colegio Jacques Cousteau,-70.786539,-33.516315
+1279,Complejo Educacional Maipú,-70.774984,-33.51673
+1280,Liceo Alto Cordillera de La Florida,-70.576655,-33.553577
+1281,Colegio Osmán Pérez Freire,-70.597104,-33.567682
+1282,Escuela de Educación Diferencial Paul Harris,-70.53455,-33.415837
+1283,Colegio San Francisco Técnico Profesional,-70.535593,-33.415638
+1284,Colegio Padre Hurtado Y Juanita De Los Andes,-70.51101,-33.41347
+1285,Escuela Básica General Bernardo O'Higgins,-70.762399,-33.509814
+1286,Colegio General San Martín,-70.762195,-33.510218
+1287,Colegio Industrial Particular Don Orione,-70.713202,-33.503106
+1288,Centro Educacional London Anexo,-70.59346,-33.552746
+1289,Liceo Polivalente Los Almendros,-70.598325,-33.541722
+1290,Colegio San Damián,-70.596665,-33.538887
+1291,Escuela Particular Papa Juan Pablo II,-70.599046,-33.530698
+1292,Colegio Polivalente Patricio Mekis,-70.77681,-33.510641
+1293,Escuela Diferencial Montecarmelo,-70.760519,-33.516356
+1294,Saint Joseph School,-70.666477,-33.353764
+1295,Escuela Básica Montahue,-70.674352,-33.35078
+1296,Colegio San Francisco Javier de Huechuraba,-70.683887,-33.35038
+1297,Liceo Técnico Profesional La Florida,-70.585216,-33.515466
+1298,Colegio Boston College San Martín,-70.777621,-33.523278
+1299,Colegio Manquecura,-70.724269,-33.387741
+1300,Jardín infantil Conejito Blanco,-70.643009,-33.445378
+1301,Escuela Básica N°823 Spendix,-70.621063,-33.453334
+1302,Colegio Manquecura Ñuñoa,-70.575085,-33.452513
+1303,Escuela Julio Barrenechea,-70.607213,-33.502082
+1304,Colegio Semper Altius,-70.55455,-33.517442
+1305,Liceo Carmela Carvajal de Prat,-70.625461,-33.443318
+1306,Boston College Alto Macul,-70.535139,-33.512354
+1307,Liceo Bicentenario Polivalente A Nº 71 Guillermo Feliú Cruz,-70.701477,-33.46416
+1308,Escuela Básica Profesor Ramón del Río,-70.702306,-33.466272
+1309,Colegio Dunalastair,-70.520457,-33.375158
+1310,Escuela Consolidada Dávila,-70.66983,-33.505532
+1311,Centro Educacional Municipal Mariano Latorre,-70.641484,-33.578446
+1312,The Craighouse Sports Campus,-70.576211,-33.317192
+1313,Escuela Particular Presidente José Joaquín Prieto,-70.630231,-33.577791
+1314,Liceo N°523 Las Américas,-70.63727,-33.577485
+1315,Colegio Polivalente Almendral De La Pintana,-70.620273,-33.596693
+1316,Complejo Educacional Santa Rita de Casia - Anexo 2,-70.61971,-33.59146
+1317,Colegio Marista Marcelino Champagnat,-70.615372,-33.588507
+1318,Escuela República de Croacia,-70.729882,-33.434229
+1319,Liceo Tecnológico Enrique Kirgberg,-70.796387,-33.528318
+1320,Colegio La Girouette,-70.568507,-33.420311
+1321,Colegio Calasanz,-70.584404,-33.449838
+1322,Escuela Anne Eleonor Roosevelt,-70.62625,-33.412868
+1323,Liceo Dario Salas,-70.669471,-33.455697
+1324,Escuela de Carabineros de Chile,-70.610314,-33.443495
+1325,Colegio Terraustral,-70.760372,-33.552439
+1326,Colegio del Real,-70.767835,-33.549052
+1327,Instituto Miguel León Prado,-70.649903,-33.488413
+1328,Escuela de la Industria Gráfica Héctor Gómez Matus,-70.657849,-33.489668
+1329,Colegio Salesianos Alameda,-70.668473,-33.447107
+1330,Colegio Mayor de Peñalolén,-70.557058,-33.490902
+1331,Colegio Alma Mater,-70.619343,-33.556447
+1332,Colegio Nuestra Señora de Guadalupe,-70.618072,-33.556177
+1333,Escuela Básica Instituto S.A.,-70.610021,-33.56252
+1334,Colegio Polivalente Cardenal Jose María Caro,-70.625169,-33.564202
+1335,Colegio Jorge Huneeus Zegers,-70.629067,-33.564527
+1336,Liceo Polivalente Sergio Silva Bascuñán,-70.644978,-33.564318
+1337,Escuela Básica Villa La Cultura,-70.632567,-33.555471
+1338,Colegio San Benito,-70.580891,-33.371395
+1339,Colegio Árabe,-70.565782,-33.400413
+1340,Escuela Salvador Sanfuentes,-70.679406,-33.440676
+1341,Colegio Santa Úrsula,-70.750633,-33.512247
+1342,Parroquial Nuestra Señora del Carmen de Quilicura,-70.729637,-33.365052
+1343,Colegio Saint Gaspar College,-70.604874,-33.460772
+1344,Fundación Educacional Colegio Notre Dame,-70.55997,-33.486397
+1345,Santa Maria de Lo Cañas,-70.553184,-33.528045
+1346,Colegio Teresiano Enrique de Ossó,-70.57113,-33.442532
+1347,Colegio Santo Domingo Padres Dominicos,-70.522175,-33.450772
+1348,Colegio Pumahue,-70.546714,-33.496746
+1349,Colegio Piamarta,-70.724566,-33.471087
+1350,Colegio Leonardo Da Vinci,-70.564716,-33.400849
+1351,Liceo Experimental Manuel de Salas,-70.590716,-33.454353
+1352,Escuela Básica José Toribio Medina,-70.594192,-33.457302
+1353,Colegio República de Costa Rica,-70.594657,-33.456489
+1354,Escuela Estado de Michigan,-70.735812,-33.367324
+1355,Colegio Cordillera de Las Condes,-70.514334,-33.397353
+1356,Escuela Básica República de Indonesia,-70.701289,-33.530756
+1357,Escuela Sol de Chile,-70.697794,-33.529023
+1358,Escuela Especial San Juan de Dios,-70.592691,-33.487068
+1359,Escuela Estrella de Chile,-70.747867,-33.436912
+1360,Escuela Ignacio Carrera Pinto,-70.73969,-33.436832
+1361,Escuela Presidente Roosevelt,-70.738289,-33.43401
+1362,Liceo Municipal Centro Educacional Pudahuel,-70.750324,-33.444755
+1363,Colegio San Damián de Molokai,-70.738092,-33.430179
+1364,Colegio Los Bosquinos,-70.773735,-33.529625
+1365,Colegio Alcazar De Las Condes,-70.581053,-33.406115
+1366,Escuela Monseñor Enrique Alvear,-70.752875,-33.459429
+1367,Liceo Monseñor Enrique Alvear,-70.752482,-33.462691
+1368,Colegio Boston College Maipú,-70.753354,-33.466556
+1369,Colegio Boston College Maipú,-70.754436,-33.466241
+1370,Escuela Albert Einstein,-70.755047,-33.433898
+1371,Escuela Alexander Graham Bell,-70.741848,-33.432547
+1372,Instituto Tecnológico San Mateo,-70.741694,-33.465009
+1373,Colegio Antilhue de Pudahuel,-70.742528,-33.46484
+1374,Colegio El Salitre,-70.750894,-33.447596
+1375,Escuela Comodoro Arturo Merino Benitez,-70.817628,-33.385025
+1376,Escuela Especial Santísima Trinidad de Pudahuel,-70.764309,-33.443127
+1377,Escuela Elvira Santa Cruz Ossa,-70.765123,-33.442742
+1378,Colegio Estado de Florida,-70.766894,-33.432851
+1379,Colegio Finlandia,-70.758677,-33.447061
+1380,Escuela Lo Boza,-70.761375,-33.38527
+1381,Colegio Epullay Montessori,-70.523012,-33.470787
+1382,Colegio Básica Melvin Jones,-70.741666,-33.440721
+1383,Escuela Especial Rompe Mi Silencio,-70.768195,-33.508816
+1384,Agrupación Intégrame a Tu Mundo,-70.781572,-33.499138
+1385,Escuela Especial Magdalena Ávalos Cruz,-70.647653,-33.480295
+1386,Colegio Manuel Arriarán Barros,-70.660883,-33.531158
+1387,Liceo Industrial Alberto Widmer,-70.767553,-33.509867
+1388,Colegio Polivalente Camilo Henríquez,-70.762899,-33.514574
+1389,Colegio de Nuestra Señora del Carmen de Maipú,-70.768513,-33.512701
+1390,Escuela Especial Andalué,-70.769448,-33.516335
+1391,Centro Educacional Técnico-Profesional CODEDUC,-70.74753,-33.509305
+1392,Escuela Básica Mercedes Marín del Solar,-70.604474,-33.422141
+1393,Escuela Santa Adela,-70.716322,-33.509397
+1394,Liceo Alcalde Gonzalo Pérez Llona,-70.723671,-33.511095
+1395,Escuela Especial Don Orione,-70.716072,-33.502548
+1396,Colegio Manantiales,-70.602514,-33.43204
+1397,Colegio Instituto Santa María,-70.596543,-33.457691
+1398,Comercial Guillermo González Heinrich N°2,-70.598382,-33.457658
+1399,Escuela Básica Thomas Jefferson,-70.660324,-33.401188
+1400,ECC Dunalastair,-70.527262,-33.380084
+1401,Colegio Wenlock School,-70.522889,-33.410657
+1402,Escuela Básica Educadora Gabriela Mistral,-70.76272,-33.445361
+1403,Liceo Municipalizado Centro Educacional La Pintana,-70.653219,-33.584332
+1404,Liceo Profesional Abdon Cifuentes,-70.657522,-33.44761
+1405,Colegio de Adultos Altazol,-70.660255,-33.451668
+1406,Escuela Sor Teresa de Los Andes,-70.73812,-33.444091
+1407,Liceo Nº 7 Luisa Saavedra de González,-70.614556,-33.424542
+1408,Escuela de Conductores,-70.658253,-33.450537
+1409,Colegio Filipense,-70.662273,-33.451829
+1410,The International Preparatory School,-70.483961,-33.361598
+1411,Colegio Terraustral del Sol,-70.780723,-33.499352
+1412,Liceo José Toribio Medina,-70.61175,-33.453809
+1413,Colegio de la Providencia Carmela Larraín de Infante,-70.766292,-33.515046
+1414,Liceo Ciudad de Brasilia,-70.855021,-33.402033
+1415,Escuela Especial Educacional Agazzi,-70.766063,-33.509298
+1416,Colegio Institución Teresiana,-70.55532,-33.424785
+1417,Colegio Alexander Fleming,-70.555358,-33.42606
+1418,Liceo Simón Bolivar,-70.554555,-33.42593
+1419,Colegio Parque Las Américas,-70.693241,-33.502295
+1420,Colegio Santa María De Los Ángeles,-70.668539,-33.544706
+1421,John Dewey College,-70.589476,-33.425154
+1422,Instituto Superior de Comercio Joaquin Vera Morales,-70.668189,-33.455505
+1423,Centro Educacional Piamartino Carolina Llona,-70.765225,-33.514498
+1424,Colegio de Adultos Santa María del Trabajo,-70.764,-33.514924
+1425,Colegio Excelsior,-70.668531,-33.452894
+1426,Colegio Santa María de Maipú,-70.745514,-33.48451
+1427,Colegio Huinganal,-70.512406,-33.335263
+1428,Colegio ArcangEl Gabriel,-70.666494,-33.4973
+1429,Colegio Montessori Huelquén,-70.504424,-33.351034
+1430,Colegio Polivalente San Rafael,-70.506719,-33.350168
+1431,Chartwell International Upper Primary and Lower Secondary School,-70.505736,-33.350726
+1432,Colegio Nido de Águilas,-70.501254,-33.350173
+1433,Escuela Particular Franz Liszt,-70.760919,-33.51495
+1434,The Angel's School,-70.594477,-33.448077
+1435,Liceo El Roble,-70.649623,-33.563713
+1436,Colegio El Patrocinio de San José,-70.628876,-33.430524
+1437,Escuela D-276 Básicas Comunes,-70.705263,-33.473848
+1438,Colegio Particular Ascensión Nicol,-70.699045,-33.469012
+1439,Colegio San Jorge,-70.55181,-33.41161
+1440,Escuela Básica y Especial Christ School,-70.746093,-33.456287
+1441,Escuela Básica Boston College Pudahuel,-70.761289,-33.453417
+1442,Escuela Monseñor Carlos Oviedo,-70.745698,-33.449584
+1443,Escuela Especial Rucamanque,-70.754383,-33.44618
+1444,Colegio San Pedro Pudahuel,-70.757231,-33.443111
+1445,Colegio Particular Andantino,-70.755979,-33.443172
+1446,Escuela Especial Talentos,-70.755943,-33.442329
+1447,Escuela Centro Educacional República Mexicana,-70.665532,-33.488986
+1448,Instituto Comercial San Pablo,-70.753755,-33.439421
+1449,Escuela Básica N°1058 Santa Beatriz,-70.753576,-33.437862
+1450,Colegio Madre Ana Eugenia,-70.753368,-33.437246
+1451,Escuela Básica San Jorge de Pudahuel,-70.752305,-33.441994
+1452,Escuela Particular Helen Rachel's School,-70.752752,-33.442378
+1453,Escuela Industrial Pudahuel,-70.752312,-33.443827
+1454,Colegio Ministro Diego Portales,-70.750803,-33.443941
+1455,Escuela Tomás Vargas y Arcaya,-70.776446,-33.500291
+1456,Escuela Particular Karol Cardenal de Cracovia,-70.693066,-33.501728
+1457,Complejo Educacional Particular Monseñor Luis Arturo Pérez,-70.688915,-33.501417
+1458,Liceo Eugenio Pereira Salas,-70.683641,-33.494706
+1459,Escuela Villa Sur,-70.682548,-33.501983
+1460,Escuela Educacional Valle Hermoso,-70.530473,-33.471132
+1461,Centro Educacional Valle Hermoso,-70.531246,-33.470768
+1462,Escuela Particular Miguel Dávila,-70.677384,-33.505792
+1463,Colegio Particular Antonio Acevedo Hernández,-70.672988,-33.49086
+1464,Kendal English School,-70.563316,-33.430474
+1465,Escuela Rafael Valentín Valdivieso,-70.636734,-33.41248
+1466,Instituto Tecnológico y Comercial Recoleta Liceo Comercial Nora Vivians Molina,-70.637587,-33.412785
+1467,Colegio Cardenal Carlos Oviedo Cavada,-70.795474,-33.513948
+1468,Escuela Básica Municipal N° 1543 “San Luis”,-70.78536,-33.511952
+1469,Colegio Polivalente Diego Portales,-70.789711,-33.509703
+1470,Escuela Básica Cristiano Los Héroes,-70.788667,-33.509771
+1471,Escuela Mariscal de Ayacucho,-70.737055,-33.440881
+1472,Colegio Huelén,-70.575546,-33.377747
+1473,Escuela España,-70.711208,-33.410087
+1474,Escuela Diferencial Juan Sandoval,-70.652705,-33.470684
+1475,Colegio Alcázar de Maipú,-70.791225,-33.556971
+1476,Colegio Dunalastair Peñalolén,-70.549863,-33.501594
+1477,Colegio Alicante del Rosal,-70.779703,-33.491167
+1478,The English Institute,-70.602464,-33.44022
+1479,Escuela Básica My Garden School,-70.722108,-33.443847
+1480,Escuela Básica Royal School,-70.718968,-33.455522
+1481,Escuela Particular Rosario Concha,-70.584807,-33.518774
+1482,Escuela Básica Colegio Bau,-70.730493,-33.449427
+1483,Centro de Educación Integral de Adultos,-70.674166,-33.508753
+1484,Escuela Básica Ricardo E. Latcham,-70.682402,-33.490638
+1485,Escuela Especial Nuestra Señora de las Peñas,-70.692407,-33.498336
+1486,Escuela Lo Valledor,-70.685287,-33.505037
+1487,Colegio María Inmaculada,-70.632263,-33.43342
+1488,Centro Politécnico San Ramón,-70.65735,-33.539355
+1489,Colegio Complejo Educacional Los Andes,-70.656353,-33.539479
+1490,Escuela Especial Clínica Dávila,-70.647201,-33.426787
+1491,Escuela Básica Isabel Riquelme,-70.63142,-33.403409
+1492,Colegio María Teresa Cancino Aguilar,-70.638532,-33.412055
+1493,Liceo Avenida Recoleta,-70.642834,-33.390284
+1494,Escuela Básica Arturo Alessandri Palma,-70.698431,-33.45646
+1495,Colegio San Jorge,-70.677612,-33.401933
+1496,Escuela de Párvulos Kinder Pando,-70.601338,-33.50666
+1497,Colegio San Viator,-70.602665,-33.506388
+1498,Escuela Aviador Dagoberto Godoy Fuentealba,-70.672515,-33.378644
+1499,Escuela Isabel Gonzalez Cares,-70.671065,-33.383886
+1500,Escuela Particular El Carmen,-70.678062,-33.38391
+1501,Colegio Alemán de Santiago (Sede Vitacura),-70.570116,-33.395917
+1502,Centro de Lenguaje Huechuraba,-70.63248,-33.372547
+1503,Escuela Escritora Marcela Paz,-70.65186,-33.3839
+1504,Escuela Las Canteras,-70.62336,-33.376115
+1505,Escuela Leyendas de Niños,-70.642924,-33.372523
+1506,Escuela Santa Victoria de Huechuraba,-70.642221,-33.37383
+1507,Club Escolar,-70.728291,-33.362308
+1508,Colegio Particular Juan Pablo,-70.676338,-33.401845
+1509,Liceo Rosa Ester Alessandri Rodríguez,-70.662214,-33.409828
+1510,Liceo San Francisco de Quito,-70.662261,-33.410416
+1511,Colegio Anglo Maipú,-70.736793,-33.49371
+1512,Colegio Mariano de Schoenstatt,-70.599108,-33.440335
+1513,Escuela Especial y de Lenguaje T Y C,-70.736936,-33.36829
+1514,Colegio Palmarés,-70.73695,-33.357363
+1515,Escuela Básica Santo Domingo,-70.652755,-33.396328
+1516,Colegio Polivalente Alejandro Flores,-70.645727,-33.404988
+1517,Colegio San Benildo,-70.652733,-33.406755
+1518,Colegio San Marcos,-70.598353,-33.473875
+1519,Colegio San Marcos,-70.597845,-33.47391
+1520,Grace College,-70.67684,-33.354485
+1521,Colegio Antártica Chilena,-70.559598,-33.389606
+1522,Escuela Particular Manuel Rodríguez,-70.654365,-33.391423
+1523,Jardin Infantil,-70.561283,-33.391187
+1524,Colegio Siglo XXI,-70.568173,-33.549557
+1525,Colegio de Parvulos San Leonardo,-70.751809,-33.500976
+1526,Escuela Educacional Diferencial Santa Teresa de Ávila,-70.648655,-33.405074
+1527,Colegio Polivalente Alejandro Flores,-70.644318,-33.405867
+1528,Tommy's Garden,-70.752315,-33.500524
+1529,Preuniversitario Nacional,-70.664848,-33.541258
+1530,Liceo Laura Vicuña,-70.664383,-33.540729
+1531,Colegio San Cristobal De Las Casas,-70.567887,-33.559869
+1532,La Nueva Escuela,-70.722851,-33.40649
+1533,Escuela Básica y Especial Centilen,-70.628819,-33.62386
+1534,King School,-70.62856,-33.621755
+1535,Colegio República de Francia,-70.60096,-33.467983
+1536,Centro Educacional Laura Vicuña,-70.709947,-33.402764
+1537,Liceo Polivalente El Señor de Renca,-70.711602,-33.401944
+1538,Jardín Infantil Las Ardillitas,-70.600193,-33.467084
+1539,Colegio El Trigal,-70.755515,-33.499977
+1540,Instituto Pablo Neruda,-70.593623,-33.459475
+1541,Colegio Waldorf de Santiago,-70.60295,-33.458705
+1542,Colegio Francisco Encina,-70.600446,-33.46376
+1543,Liceo Amanda Labarca,-70.549927,-33.38852
+1544,Escuela Básica Irarrázaval,-70.583866,-33.45585
+1545,Escuela de Lenguaje Boy Happy,-70.589764,-33.46226
+1546,Colegio Hispano Americano,-70.63952,-33.455806
+1547,Instituto Chileno Británico de Cultura,-70.644997,-33.440985
+1548,Instituto Profesional Escuela Moderna Música y Danza Campus Central,-70.582375,-33.396016
+1549,Escuela Especial Nuevo Mundo de la Granja,-70.62393,-33.519127
+1550,Escuela Técnica Libertador Bernardo O'Higgins,-70.653437,-33.42542
+1551,Escuela Básica Particular Teresiana de San Gabriel,-70.655221,-33.425755
+1552,Colegio George Washington,-70.651801,-33.424684
+1553,Escuela Básica Maryland College,-70.658765,-33.420699
+1554,Liceo Miguel Rafael Prado,-70.662164,-33.420933
+1555,Escuela de Conductores Independencia,-70.660523,-33.421417
+1556,Instituto de Educación de Adultos Macul,-70.600144,-33.49366
+1557,Colegio El Alba de Macul,-70.598718,-33.482413
+1558,Colegio Técnico Profesional República Argentina,-70.629529,-33.454348
+1559,Centro Educacional Federico García Lorca,-70.704924,-33.405265
+1560,Escuela Básica Particular N° 1277 Roquer,-70.70255,-33.406345
+1561,Colegio San Sebastián,-70.665626,-33.437815
+1562,Instituto Alonso De Ercilla,-70.666647,-33.437035
+1563,Universidad San Sebastián,-70.667943,-33.446053
+1564,Colegio Parroquial San Miguel,-70.649754,-33.486881
+1565,Colegio St Elena Carmelitas Mision Teres,-70.669587,-33.441009
+1566,Colegio de Porfesores Metropolitano,-70.670284,-33.438955
+1567,Escuela Básica República de Alemania,-70.67548,-33.431432
+1568,Colegio Diego de Almagro,-70.673785,-33.438609
+1569,Escuela Republica De Israel,-70.67476,-33.439551
+1570,Liceo y Colegio Nuevo Hispano Chileno,-70.671047,-33.440713
+1571,Liceo Industrial A-22 de Santiago,-70.637239,-33.457833
+1572,Liceo Javiera Carrera,-70.657386,-33.439473
+1573,Liceo José Miguel Carrera,-70.667689,-33.449227
+1574,Colegio Campvs College,-70.614806,-33.437077
+1575,Universidad La República,-70.662562,-33.441754
+1576,Colegio Boston College la Farfana,-70.768225,-33.490609
+1577,Liceo Nº2 Miguel Luis Amunátegui,-70.675842,-33.444157
+1578,Colegio María Luisa Villalón,-70.674554,-33.443539
+1579,Liceo Miguel de Cervantes y Saavedra,-70.671647,-33.443678
+1580,Liceo Tecnico A N° 27 Clelia Clavel Dinat,-70.67052,-33.443171
+1581,Colegio San Felipe,-70.737558,-33.462483
+1582,Colegio Santiago de Pudahuel,-70.755732,-33.456351
+1583,Escuela María Teresa School Número 2,-70.672154,-33.465585
+1584,Escuela Básica Guillermo Matta,-70.643495,-33.461756
+1585,Complejo Educacional Alberto Widmer,-70.756487,-33.501967
+1586,Escuela Particular San Lazaro de La Salle,-70.661613,-33.454888
+1587,Escuela Básica Francisco Andrés Olea,-70.646548,-33.458636
+1588,Colegio Francisco Arriarán,-70.648703,-33.459015
+1589,Escuela Boroa,-70.674875,-33.505158
+1590,Escuela Básica La Araucaria de Maipú,-70.79021,-33.524601
+1591,Jardín Infantil San Antonio María Zaccaría,-70.652799,-33.467446
+1592,Colegio San Alberto Hurtado,-70.760718,-33.463758
+1593,Puerto Futuro,-70.746075,-33.461693
+1594,Escuela de Lenguaje Nuestra Señora del Pilar,-70.755135,-33.505719
+1595,Centro Educacional Casa Talleres San Vicente de Paul,-70.677227,-33.457335
+1596,Liceo Bicentenario Polivalente Italia,-70.650596,-33.470605
+1597,Colegio Intercultural Trememn,-70.762768,-33.500999
+1598,Escuela Básica Educadores de Chile,-70.640157,-33.537908
+1599,Centro Educacional Purkuyen,-70.63709,-33.537152
+1600,Escuela Especial la Granja,-70.631235,-33.532411
+1601,Escuela de Lenguaje Mi Familia,-70.748925,-33.500256
+1602,Colegio Dagoberto Godoy,-70.632855,-33.540986
+1603,Liceo Teniente Dagoberto Godoy Nº4,-70.714016,-33.451202
+1604,Colegio Providencia,-70.618263,-33.432778
+1605,Escuela de Lenguaje Luna Azul,-70.770604,-33.525944
+1606,Colegio San Lucas,-70.702942,-33.524528
+1607,Colegio Polivatente Saint Trinity College,-70.68981,-33.529593
+1608,Escuela Golda Meir,-70.718022,-33.450852
+1609,San Benito Educa,-70.775618,-33.529724
+1610,Colegio Csa Estudios Futuro Providencia,-70.622911,-33.434486
+1611,Colegio The Southland School,-70.496401,-33.364357
+1612,Colegio Sofia Infante Hurtado,-70.757914,-33.525642
+1613,Preutech,-70.755421,-33.516393
+1614,Escuela Particular España,-70.729119,-33.419617
+1615,Colegio San Francisco Javier,-70.726704,-33.420862
+1616,Escuela Cristian and Caren School,-70.719597,-33.421827
+1617,Escuela Olga Navarro Sepúlveda,-70.703962,-33.424965
+1618,Colegio y Centro Comunitario San Luis Beltrán,-70.771059,-33.430006
+1619,Liceo Politécnico B-79 Capitán de Corbeta I.M. Pedro González Pacheco,-70.701525,-33.422425
+1620,Escuela Diego Portales,-70.701446,-33.421273
+1621,Escuela Básica Municipal Grenoble,-70.695285,-33.426787
+1622,Escuela Especial San Jorge de Quinta Normal,-70.693586,-33.429028
+1623,Escuela Básica Particular Saint Maurice's,-70.728278,-33.502211
+1624,Colegio Diferencial Cerrillos,-70.718342,-33.497134
+1625,Escuela Particular Industrial Cerrillos,-70.717641,-33.496739
+1626,Escuela Santa Teresa de Avila,-70.725012,-33.489903
+1627,Escuela Diferencial Santa Teresa de Ávila,-70.763543,-33.442927
+1628,Escuela de Lenguaje Voces,-70.76317,-33.442087
+1629,Colegio Diferencial Jesús Nazareno,-70.760275,-33.442785
+1630,Colegio Josefino Santísima Trinidad,-70.618879,-33.435876
+1631,Liceo Politecnico Particular Hannover,-70.744265,-33.49918
+1632,Liceo Santiago Bueras Y Avaria,-70.751448,-33.505276
+1633,Colegio Charles School,-70.730161,-33.433205
+1634,Colegio Polivalente Falcón College,-70.713969,-33.426816
+1635,Escuela Estrella Reina de Chile,-70.725006,-33.499646
+1636,Escuela Inglaterra,-70.703754,-33.441178
+1637,Colegio Coyancura,-70.586457,-33.429037
+1638,Colegio Santa Catalina Labouré,-70.570177,-33.44953
+1639,Escuela Básica Echaurren Nº 2,-70.738989,-33.477773
+1640,Escuela Particular Víctor Hugo,-70.693512,-33.41614
+1641,Liceo Confederación Suiza,-70.570169,-33.458992
+1642,Colegio José Arrieta,-70.55821,-33.462064
+1643,Escuela Básica Cadete Arturo Prat Chacón,-70.656528,-33.448773
+1644,Liceo Rafael Sotomayor,-70.554921,-33.395139
+1645,Liceo Industrial Benjamín Franklin,-70.697009,-33.429468
+1646,Colegio Nuestra Señora Del Camino,-70.552426,-33.445165
+1647,Colegio Saint John's Villa Academy,-70.553379,-33.433622
+1648,Colegio Santa María Reina,-70.550704,-33.451741
+1649,Colegio Chile,-70.654498,-33.5011
+1650,Escuela Poeta Victor Domingo Silva,-70.634609,-33.502855
+1651,Escuela Particular Gran Avenida,-70.656105,-33.505881
+1652,Escuela Insigne Gabriela Mistral,-70.709175,-33.432155
+1653,Escuela Básica Los Héroes de Yungay,-70.618002,-33.521708
+1654,Colegio Princess Anne School,-70.660276,-33.521048
+1655,Colegio San Gregorio de la Salle,-70.620394,-33.536594
+1656,Colegio Saint Christian College,-70.623949,-33.553802
+1657,Colegio San Cristóbal College,-70.652373,-33.495436
+1658,Liceo Técnico Profesional Patricio Aylwin Azócar,-70.628667,-33.555197
+1659,Liceo de Adultos Francisco Vergara,-70.575209,-33.533522
+1660,Jardín Infantil Musical Pequeño Mozart,-70.569236,-33.43862
+1661,Colegio Víctor Domingo Silva,-70.572734,-33.445417
+1662,Colegio Terra Nova,-70.568719,-33.442095
+1663,Complejo Educacional La Reina,-70.532355,-33.452947
+1664,Complejo Educacional La Reina,-70.533688,-33.452915
+1665,Colegio San Constantino,-70.53717,-33.452333
+1666,Escuela Particular Pablo Goyeneche Iver,-70.668116,-33.535312
+1667,Escuela Básica Oscar Encalada Yovanovich,-70.666383,-33.534896
+1668,Colegio Naciones Unidas,-70.67382,-33.527117
+1669,Escuela Los Quillayes,-70.592705,-33.566061
+1670,Colegio Los Navíos,-70.609872,-33.569463
+1671,Escuela Pablo de Tarso,-70.667177,-33.516275
+1672,Colegio San Luis de Las Condes,-70.574104,-33.430562
+1673,Colegio Santo Tomás,-70.62736,-33.559819
+1674,Escuela Esperanza Joven,-70.667626,-33.518731
+1675,"Escuela Especial N° 263 ""Educadoras Agazzi""",-70.628466,-33.543837
+1676,Colegio Polivalente Bahía Darwin,-70.62643,-33.544305
+1677,Escuela Especial Campanita de La Granja,-70.624418,-33.555341
+1678,R-Molino,-70.664615,-33.511463
+1679,Escuela Especial Mis Amiguitos de la Granja,-70.623523,-33.55705
+1680,Liceo Politecnico San Luis,-70.652852,-33.507035
+1681,Escuela Básica Municipal,-70.651801,-33.507303
+1682,Colegio Tomás Moro,-70.65086,-33.508059
+1683,Colegio Religioso San Javier,-70.647143,-33.505705
+1684,Colegio Santa Margarita,-70.644726,-33.506166
+1685,Colegio Santo Cura de Ars,-70.652142,-33.506582
+1686,Escuela Marcela Paz,-70.60796,-33.530639
+1687,Centro Educacional Santa Clara,-70.657117,-33.520824
+1688,Escuela Básica Sendero del Saber,-70.638811,-33.526547
+1689,Escuela Particular Carlos Pezoa Véliz,-70.728831,-33.427187
+1690,Colegio Palestino,-70.655196,-33.526772
+1691,Instituto Comercial Ema Díaz Sierra Diur,-70.642048,-33.529838
+1692,Escuela Básica N°128 San Ramón,-70.650129,-33.528617
+1693,Escuela Básica y Especial El Nazareno,-70.653469,-33.529557
+1694,Colegio San José de la Familia,-70.63113,-33.561895
+1695,Liceo Municipal Araucanía,-70.637448,-33.534758
+1696,San Esteban,-70.602053,-33.557968
+1697,Escuela Sótero del Río,-70.605085,-33.539286
+1698,Colegio Emaus,-70.559994,-33.39823
+1699,Escuela Especial Nueva Cordillera,-70.560117,-33.397806
+1700,Colegio Andino Antillanca,-70.569824,-33.425563
+1701,Colegio Quimay,-70.572833,-33.425907
+1702,Colegio Alamiro,-70.546638,-33.420688
+1703,Escuela Básica San Carlos De La Florida,-70.61175,-33.548112
+1704,Escuela Especial Girasol,-70.61367,-33.547944
+1705,Colegio Particular Isla Wellington,-70.606997,-33.546295
+1706,Escuela Básica Alberto Magno La Florida,-70.609505,-33.556019
+1707,Colegio Licarayén,-70.598289,-33.547432
+1708,Colegio Familia de Nazareth,-70.60106,-33.547399
+1709,Escuela de Lenguaje Palu,-70.604172,-33.553749
+1710,Liceo Indira Gandhi,-70.58999,-33.5524
+1711,Colegio Particular San Francisco De Asís,-70.591989,-33.558372
+1712,Escuela Especial la Pascana,-70.591451,-33.557535
+1713,Escuela Particular Monseñor Diego Rosales,-70.595907,-33.557896
+1714,Escuela Básica Mario Arce Gatica,-70.664381,-33.562684
+1715,Escuela José Abelardo Núñez N°2,-70.664617,-33.560671
+1716,Liceo Politécnico Ciencia y Tecnología,-70.659814,-33.541553
+1717,Colegio IDOP,-70.661457,-33.542394
+1718,Complejo Educacional Stella Maris,-70.673921,-33.557069
+1719,Jardín Infantil Crayones,-70.57575,-33.486727
+1720,Melodia de la Florida,-70.576721,-33.537574
+1721,Escuela Básica Las Araucarias,-70.58587,-33.510632
+1722,Escuela Básica Nueva Las Cumbres,-70.531222,-33.47354
+1723,Escuela de Eduacación Diferencial Lo Barnechea,-70.508096,-33.353342
+1724,Colegio Shirayuri,-70.58905,-33.520274
+1725,Centro Educacional San Esteban Martir,-70.505833,-33.361348
+1726,Complejo Educacional Cardenal Antonio Samoré,-70.593114,-33.517951
+1727,Colegio Sagrado Corazón de la Reina,-70.543678,-33.46289
+1728,Liceo Augusto D'Halmar,-70.581319,-33.460117
+1729,Colegio María Elena,-70.60361,-33.563214
+1730,Liceo Antonio Hermida Fabres,-70.564322,-33.476975
+1731,Escuela Básica Santa Sofía,-70.564823,-33.475826
+1732,Escuela Particular Arturo Matte Larraín,-70.649338,-33.548283
+1733,The Forest College,-70.672157,-33.554654
+1734,Liceo Polivalente Juan Gómez Millas,-70.670714,-33.549468
+1735,Liceo Christa Mc Auliffe,-70.670133,-33.54916
+1736,Escuela y Liceo Liahona,-70.668685,-33.547075
+1737,Escuela Diferencial Para Niños Sordos,-70.668239,-33.549704
+1738,Complejo Educacional Felipe Herrera Lane,-70.666305,-33.560016
+1739,Colegio Villa Santa María,-70.674919,-33.553071
+1740,Escuela Especial Gabriela Mistral,-70.666184,-33.545346
+1741,Escuela Especial Fundación Leopoldo Donneba,-70.544916,-33.439846
+1742,Colegio Las Condes,-70.519992,-33.374697
+1743,Escuela El Castillo,-70.616664,-33.590638
+1744,Escuela Especial Municipal Hellen Keller,-70.574249,-33.443438
+1745,Colegio Santa Cruz,-70.651569,-33.463679
+1746,Liceo Isaura Dinator de Guzmán,-70.678983,-33.445612
+1747,Liceo Bicentenario Teresa Prat de Sarratea,-70.64583,-33.470377
+1748,Liceo de Aplicación Rector Jorge E. Schne,-70.667216,-33.446436
+1749,Liceo A-10 Manuel Barros Borgoño,-70.649251,-33.466936
+1750,Liceo Valentín Letelier,-70.645483,-33.426332
+1751,Liceo Andrés Bello,-70.652894,-33.486197
+1752,Liceo Polivalente Arturo Alessandri Palma,-70.63112,-33.446178
+1753,Liceo Confederación Suiza,-70.637344,-33.451475
+1754,Liceo Tajamar,-70.604552,-33.421944
+1755,Escuela Especial N°2422 Ayekan,-70.554152,-33.542838
+1756,Colegio Santa Cecilia,-70.66729,-33.440821
+1757,Escuela República de Panamá,-70.678071,-33.442184
+1758,Escuela Piloto Pardo F-65,-70.653023,-33.466079
+1759,Escuela Básica Paulo Freire,-70.724689,-33.417432
+1760,Colegio Oxford,-70.762907,-33.505977
+1761,Escuela Básica Unión Latinoamericana,-70.691965,-33.46351
+1762,Liceo Miguel de Cervantes y Saavedra,-70.670978,-33.443332
+1763,Escuela Básica Pedro Aguirre Cerda,-70.693392,-33.481681
+1764,Colegio Alemán Sankt Thomas Morus,-70.609767,-33.425948
+1765,Instituto de Humanidades Luis Campino,-70.610608,-33.425697
+1766,The Kent School,-70.605716,-33.442364
+1767,Colegio Palmarés Oriente,-70.727862,-33.34822
+1768,Colegio San Carlos de Quilicura,-70.726528,-33.356974
+1769,Colegio San Adrián,-70.730873,-33.361628
+1770,Liceo Barros Arana,-70.682768,-33.437396
+1771,Escuela Unesco,-70.676974,-33.381186
+1772,Escuela Particular Instituto América,-70.764716,-33.507504
+1773,Colegio Nazaret de La Florida,-70.568923,-33.561914
+1774,Escuela especial de Sordos Santiago Apóstol,-70.681415,-33.436706
+1775,Colegio Compañía de María Seminario,-70.631469,-33.437197
+1776,Instituto Comercial Blas Cañas,-70.642297,-33.445497
+1777,Escuela Básica Blas Cañas,-70.64128,-33.445367
+1778,Colegio Técnico Profesional Aprender,-70.617345,-33.557162
+1779,Liceo José Miguel Infante,-70.663909,-33.432999
+1780,The Forest College,-70.676281,-33.552265
+1781,Escuela Especial Clemente de Jesús,-70.684601,-33.551008
+1782,Escuela Canciller Orlando Letelier Del Solar,-70.687928,-33.552379
+1783,Colegio Cardenal José María Caro,-70.626274,-33.564265
+1784,Escuela General Alberto Bachelet Martínez,-70.681209,-33.566215
+1785,Escuela Nemesio Antúnez,-70.663256,-33.571018
+1786,Escuela Particular Miguel de Cervantes,-70.672831,-33.579008
+1787,Escuela Básica Batalla de la Concepción,-70.669761,-33.579768
+1788,Centro Educacional Denver Colorado School,-70.689101,-33.575055
+1789,Colegio polivalente Paul Harris School,-70.68848,-33.575301
+1790,Escuela Básica Bremen,-70.657405,-33.558952
+1791,Escuela de Artes y Tecnología de Maipú (EAT),-70.792827,-33.552485
+1792,Colegio Los Alpes Maipu,-70.781604,-33.56506
+1793,Instituto Docencia,-70.584765,-33.418551
+1794,Colegio Laudare,-70.58464,-33.418342
+1795,Colegio Likankura,-70.546854,-33.473269
+1796,Escuela Especial Juan Pablo II,-70.542279,-33.468324
+1797,Liceo Juan Bautista Pastene,-70.53838,-33.473159
+1798,Escuela Unión Nacional Árabe,-70.534645,-33.466225
+1799,Escuela Básica Tobalaba,-70.555871,-33.473736
+1800,Escuela Particular Villa el Sol,-70.669786,-33.555058
+1801,Colegio San Fernando,-70.578027,-33.503227
+1802,Escuela Básica Hispano Americano,-70.670046,-33.551421
+1803,Colegio María Imaculada,-70.675038,-33.552471
+1804,Liceo Bicentenario de niñas Maipú,-70.784707,-33.492208
+1805,Colegio Sol del Illimani,-70.604573,-33.53323
+1806,Escuela de Conductores Fénix,-70.654057,-33.47982
+1807,Liceo Polivalente Mercedes Marin Del Solar,-70.579447,-33.471742
+1808,Liceo Municipal Manuel Rojas,-70.594738,-33.475444
+1809,Colegio Nº 2 de Ñuñoa,-70.578948,-33.469304
+1810,Escuela Básica Juan Moya Morales,-70.590586,-33.468157
+1811,Colegio San Juan Bautista,-70.597757,-33.467462
+1812,Liceo Villa Macul Académia,-70.600558,-33.481718
+1813,Escuela Basica The New School,-70.587137,-33.484653
+1814,Liceo Juan Gómez Millas,-70.672794,-33.549094
+1815,Colegio San Leonardo,-70.756563,-33.49966
+1816,Escuela Particular Ecole Noel,-70.663044,-33.497296
+1817,Escuela Básica El Vergel,-70.600928,-33.435118
+1818,Libertador Simón Bolívar,-70.58299,-33.479867
+1819,Jardín Infantil Javiera Carrera,-70.644421,-33.384526
+1820,Centro Educacional Escritores de Chile,-70.644861,-33.385452
+1821,Centro Educacional San Lorenzo,-70.655871,-33.390318
+1822,Liceo Polivalente Abdón Cifuentes,-70.663144,-33.39613
+1823,Escuela Especial Humberto Aranda Iribarren,-70.663317,-33.397734
+1824,Colegio Atenas,-70.561701,-33.521591
+1825,Colegio La Virgen De Pompeya,-70.540243,-33.406166
+1826,Escuela Especial El Castillo de los Tres Hermanos,-70.553775,-33.438597
+1827,Colegio Kendal English School,-70.589163,-33.454895
+1828,Liceo Madre Cecilia Lazzeri,-70.667808,-33.533292
+1829,Colegio Particular Tantauco El Bosque,-70.670372,-33.55603
+1830,Complejo Educacional Particular Las Acacias,-70.670312,-33.568644
+1831,Colegio Alameda,-70.704114,-33.458789
+1832,Jardín Infantil El Llano,-70.654309,-33.481164
+1833,Liceo Industrial Chileno Alemán,-70.594709,-33.458352
+1834,Cepech,-70.598185,-33.456355
+1835,Centro Politécnico Particular San Ramón,-70.653166,-33.555791
+1836,Colegio Miguel de Cervantes,-70.655765,-33.54391
+1837,Liceo Portal La Cisterna,-70.656332,-33.5154
+1838,Escuela Particular Parque Asunción,-70.679909,-33.371729
+1839,Escuela Básica Parque Asunción,-70.680586,-33.370191
+1840,Escuela Básica Vicente Reyes Palazuelos,-70.750776,-33.516825
+1841,Colegio Kronberg College,-70.742603,-33.502022
+1842,Liceo Brígida Walker,-70.624174,-33.461825
+1843,Escuela Ciudad de Lyon,-70.656717,-33.556065
+1844,Colegio Christian Garden School,-70.629208,-33.554652
+1845,Escuela Particular Adventista Santiago Norte,-70.690669,-33.371344
+1846,Liceo Poeta Federico García Lorca,-70.69074,-33.370041
+1847,Escuela Raúl Sáez Sáez,-70.688943,-33.512409
+1848,Complejo Educacional Maipú Anexo Rinconada,-70.794941,-33.506836
+1849,Liceo Profesora Aurelia Rojas Burgos,-70.620002,-33.560151
+1850,Escuela Básica Saint Henry School,-70.675644,-33.464678
+1851,Liceo José Ignacio Zenteno,-70.769493,-33.503256
+1852,Colegio Particular de Asís,-70.767801,-33.510784
+1853,American British Schools,-70.566602,-33.521446
+1854,Colegio Alcántara de la Cordillera,-70.586162,-33.521998
+1855,Escuela Básica Silvia Salas Edwards Reli,-70.684049,-33.466541
+1856,Colegio Teniente Dagoberto Godoy,-70.658523,-33.559748
+1857,Escuela Particular Celestín Freinet,-70.641059,-33.557349
+1858,Chilean Eagles College-La Pintana,-70.647952,-33.556575
+1859,Colegio Santo Tomas,-70.692511,-33.57579
+1860,Liceo Malaquías Concha,-70.621199,-33.528311
+1861,Escuela Básica José Marti,-70.683823,-33.541694
+1862,Escuela Bélgica,-70.625401,-33.534666
+1863,Escuela Básica Tecno-Sur,-70.631615,-33.536849
+1864,Escuela Básica Islas De Chile,-70.614169,-33.545969
+1865,Escuela Básica N°263 Ramón Freire,-70.77106,-33.498203
+1866,Escuela El Llano de Maipú,-70.749984,-33.516567
+1867,Colegio Espíritu Santo Del Verbo Divino,-70.619547,-33.492948
+1868,Escuela Básica Los Alerces de Maipú,-70.777736,-33.538994
+1869,Colegio Salvador Dalí,-70.77701,-33.539721
+1870,Escuela José Prieto Vial,-70.738132,-33.508789
+1871,Escuela Básica Lothar Kommer Bruger,-70.733741,-33.506777
+1872,Escuela de Lenguaje Nuestra Señora de San Gerónimo,-70.76405,-33.522942
+1873,Colegio Polivalente Nueva Nazareth,-70.615418,-33.582258
+1874,Liceo Marcelo Astoreca Correa,-70.625624,-33.595653
+1875,Escuela Municipal Violeta Parra,-70.649807,-33.577203
+1876,Escuela Básica Club Hípico,-70.678637,-33.580064
+1877,Colegio Aurora de Chile,-70.601497,-33.445826
+1878,Liceo Tecnico N°58 José María Narbona,-70.580708,-33.451731
+1879,Escuela Básica Miravalle,-70.528343,-33.479799
+1880,Escuela Luis Arrieta Cañas,-70.55607,-33.464297
+1881,Colegio Bicentenario Elvira Hurtado de Matte de Santiago,-70.696813,-33.421403
+1882,Colegio Nº 1 Ñuñoa,-70.588941,-33.470766
+1883,Escuela Básica N°389 República de Estados Unidos,-70.714321,-33.444743
+1884,Escuela Básica Mustafa Kemal Ataturk,-70.710023,-33.439897
+1885,Escuela Básica María Luisa Bombal,-70.736727,-33.41544
+1886,Escuela Especial Sargento Candelaria Ane,-70.762759,-33.414912
+1887,Escuela Juana De Lestonac,-70.724293,-33.40292
+1888,Centro Politécnico de Conchalí,-70.662041,-33.382231
+1889,Complejo Educacional Juanita Fernández Solar,-70.641534,-33.403055
+1890,Escuela Sol Naciente,-70.661934,-33.387277
+1891,San Juan de Las Condes,-70.58381,-33.429615
+1892,Escuela Las Américas,-70.773186,-33.548298
+1893,Colegio San Juan Diego,-70.643851,-33.381896
+1894,Escuela Doctora Eloísa Díaz Insunza,-70.660153,-33.382296
+1895,Escuela Especial Arca de Noé,-70.664273,-33.376281
+1896,Liceo Particular Santa Teresita,-70.674464,-33.412276
+1897,Colegio España,-70.640836,-33.395945
+1898,Escuela Básica República de Austria,-70.695043,-33.474969
+1899,Colegio Manuel José Irarrázabal,-70.676354,-33.459277
+1900,Escuela Blue Star College,-70.691344,-33.517497
+1901,Colegio Polivalente Saint Orland Nº 2,-70.701163,-33.518312
+1902,Lincoln College Huechuraba,-70.674621,-33.357817
+1903,Centro Educacional Mariano Egaña,-70.572337,-33.470817
+1904,Escuela Básica Las Espigas,-70.696867,-33.515126
+1905,Escuela Básica Conquistando Futuro,-70.697616,-33.514645
+1906,Escuela Especial Tamarugal,-70.696793,-33.515883
+1907,Escuela Particular Adventista Buenaventura,-70.694956,-33.506006
+1908,Colegio Rosa Elvira Matte de Prieto,-70.692806,-33.507235
+1909,Centro Educacional Cardenal José María Caro,-70.693173,-33.507988
+1910,Liceo Juan Pablo Ii De Las Condes,-70.536156,-33.420362
+1911,Escuela Particular Santa Luisa de Marillac,-70.632426,-33.359696
+1912,Escuela Básica D-200 Villa Macul,-70.593316,-33.491615
+1913,Colegio San Fernando,-70.576215,-33.504576
+1914,Colegio Técnico Profesional San Ramón La Cisterna,-70.656926,-33.538131
+1915,Colegio Polivalente Santo Tomas,-70.627837,-33.559516
+1916,Liceo Municipal La Granja Poeta Neruda,-70.62866,-33.551508
+1917,Escuela Nanihue,-70.640416,-33.549722
+1918,Centro Educacional Paula Jaraquemada,-70.645052,-33.551821
+1919,Liceo Comercial Vate Vicente Huidobro,-70.636462,-33.537289
+1920,Colegio Liceo Comercial San José,-70.755927,-33.517789
+1921,Colegio Liahona Cordillera,-70.586412,-33.543996
+1922,Escuela Particular San Marcelo,-70.631696,-33.551728
+1923,Escuela Básica Benjamín Sebercaseaux,-70.629207,-33.553822
+1924,Escuela Jose Bernardo Suárez,-70.607608,-33.477661
+1925,Escuela Básica Nuestra Señora del Pilar,-70.58189,-33.489998
+1926,Colegio Pablo Apóstol,-70.536132,-33.534573
+1927,Escuela Particular Parroquial Domingo Savio,-70.646517,-33.537886
+1928,Escuela Básica Paul Harris,-70.660082,-33.567186
+1929,Liceo Elena Caffarena Morice,-70.666959,-33.570312
+1930,Escuela Básica Aviadores,-70.664246,-33.550137
+1931,Colegio Alicante de Maipú,-70.756819,-33.474639
+1932,Colegio Cristiano Oriente,-70.749298,-33.474905
+1933,Bernadette college,-70.594171,-33.55076
+1934,Colegio Le Monde,-70.588903,-33.550632
+1935,Colegio Polivalente Profesor Guillermo Gonzalez Heinrich,-70.616454,-33.439821
+1936,Colegio Saint Francis College,-70.735582,-33.477676
+1937,Colegio Madre de la Divina Providencia,-70.598045,-33.48257
+1938,Liceo Carmela Silva Donoso,-70.605606,-33.46756
+1939,Escuela Básica Brígida Walker Anexo D-18,-70.619702,-33.467635
+1940,Escuela Particular El Greco,-70.665837,-33.497055
+1941,Colegio Philippe Cousteau,-70.591602,-33.552669
+1942,Colegio Centenario,-70.761096,-33.499639
+1943,Colegio Centenario,-70.761007,-33.500223
+1944,Instituto Luis Gandarillas,-70.755742,-33.504335
+1945,Escuela de Farellones,-70.311794,-33.35247
+1946,Liceo Benjamín Vicuña Mackenna,-70.58219,-33.52196
+1947,Escuela Particular Unidad Divina,-70.60065,-33.53739
+1948,Escuela Básica Base El Bosque,-70.674946,-33.562388
+1949,Instituto Superior de Comercio Diego Portales,-70.605708,-33.46604
+1950,Escuela Particular Claudio Matte,-70.633104,-33.520005
+1951,Escuela Básica Sanitas,-70.628112,-33.521995
+1952,Escuela Básica Poeta Óscar Castro Zúñiga,-70.622961,-33.530482
+1953,Complejo Educacional Esperanza,-70.604019,-33.489132
+1954,Escuela Particular Colegio Cedi,-70.59404,-33.490996
+1955,Colegio William Kilpatrick,-70.521352,-33.394295
+1956,Escuela Especial San José de Peñalolén,-70.586754,-33.503705
+1957,Escuela Especial Gabriela Mistral de Peñalolén,-70.566046,-33.468735
+1958,Colegio Bellavista,-70.599871,-33.513117
+1959,Colegio Bellavista,-70.60145,-33.51915
+1960,Liceo Victor Jara,-70.642816,-33.58329
+1961,Colegio de Santa Lucia,-70.651595,-33.523162
+1962,Chilean Eagles College,-70.65047,-33.524369
+1963,Liceo Politécnico de San Joaquín,-70.640481,-33.483578
+1964,Colegio Internacional Alba,-70.74584,-33.480174
+1965,Liceo Comercial Padre Alberto Hurtado,-70.681774,-33.502019
+1966,Liceo Técnico Clotario Blest Riffo,-70.681936,-33.501436
+1967,Colegio Barrie Montessori,-70.524536,-33.469397
+1968,Colegio Santa María,-70.610266,-33.51325
+1969,Escuela Básica Brother's School,-70.595571,-33.538919
+1970,Colegio San Joaquín,-70.728365,-33.399434
+1971,The Greenland School,-70.722472,-33.458144
+1972,Escuela Mercedes Fontecilla de Carrera,-70.746668,-33.366598
+1973,Colegio Camilo Ortúzar Montt,-70.590427,-33.504394
+1974,Escuela La Victoria,-70.679438,-33.48787
+1975,Liceo Bicentenario Matilde Huici Navas,-70.531818,-33.475627
+1976,Escuela Bernardo Leighton,-70.679355,-33.574656
+1977,Colegio Polivalente Agustiniano,-70.680007,-33.569928
+1978,Centro Educacional Profesor Guillermo González Heinrich,-70.597249,-33.458078
+1979,Colegio Saint Joseph Thomas School,-70.570881,-33.543287
+1980,Colegio Swedenborg College,-70.582886,-33.492194
+1981,Escuela Básica Tupahue,-70.641212,-33.553938
+1982,Liceo Experimental Artistico B-66,-70.687534,-33.431922
+1983,Liceo Polivalente Juan Antonio Rios,-70.686415,-33.431671
+1984,Colegio Enrique Alvear de Cerro Navia,-70.737368,-33.416986
+1985,Escuela Teniente Hernán Merino Correa,-70.761316,-33.432554
+1986,Escuela Ciudad Santo Domingo De Guzmán,-70.729878,-33.430696
+1987,Colegio Neptuno,-70.727911,-33.435817
+1988,Colegio Saint Louis School,-70.774341,-33.562369
+1989,Escuela San Daniel,-70.765041,-33.428484
+1990,Escuela Básica Aconcagua Pudahuel,-70.754532,-33.428892
+1991,Saint Mary Joseph School,-70.610303,-33.482062
+1992,King Edwards School I,-70.782379,-33.52517
+1993,Colegio San Sebastián de La Rinconada,-70.795724,-33.50875
+1994,Colegio Peter College,-70.726734,-33.502402
+1995,Escuela Básica Rosa Jaraquemada Walton,-70.624099,-33.451925
+1996,Colegio Universitario El Salvador,-70.621531,-33.448403
+1997,Colegio Padre Pedro Arrupe,-70.744014,-33.366156
+1998,Escuela Carlos Fernández Peña,-70.552651,-33.46721
+1999,Liceo Enrique Backausse,-70.674638,-33.482892
+2000,Liceo Polivalente Santa Juliana,-70.648465,-33.406806
+2001,Escuela de Lenguaje Cariqueo,-70.738695,-33.352459
+2002,Liceo Bicentenario Francisco Bilbao Barquín,-70.753441,-33.354597
+2003,Colegio Antupirén,-70.555013,-33.475841
+2004,Colegio La Maisonnette,-70.576342,-33.385664
+2005,Colegio Particular La Concepción,-70.582688,-33.526534
+2006,Liceo de Aplicación Rector Jorge E. Schne,-70.666987,-33.445834
+2007,Liceo Polivalente La Cisterna N. 1,-70.651282,-33.529064
+2008,Liceo Municipal Alcalde Jorge Indo,-70.704845,-33.365828
+2009,Colegio Excelsior,-70.668884,-33.451722
+2010,Liceo Politecnico Paulina Von Mallinckrodt,-70.63268,-33.432921
+2011,Colegio Apostol San Pedro,-70.609221,-33.454351
+2012,Colegio República de Siria,-70.588616,-33.464707
+2013,Colegio Particular Regina Pacis,-70.596631,-33.44324
+2014,Colegio Suizo de Santiago,-70.608465,-33.456191
+2015,Colegio Santa Lucia De Lo Cañas,-70.563438,-33.517856
+2016,Escuela Básica y Especial Mario Baeza,-70.769168,-33.4896
+2017,Escuela Particular Valle Verde,-70.58025,-33.541133
+2018,Liceo Comercial Gabriel González Videla,-70.591024,-33.451937
+2019,Colegio Cantagallo,-70.509733,-33.366804
+2020,Colegio Quinto Centenario,-70.554959,-33.536383
+2021,Centro Educacional La Florida,-70.589031,-33.554173
+2022,Colegio Antu,-70.677591,-33.540783
+2023,Instituto Politécnico San Miguel Arcángel,-70.649135,-33.487213
+2024,Colegio Preciosa Sangre – Ñuñoa,-70.60499,-33.459201
+2025,Colegio San Esteban Diacono,-70.553623,-33.382874
+2026,Colegio Particular Marqués de Ovando,-70.667257,-33.492905
+2027,Colegio Alcántara La Florida,-70.61046,-33.510615
+2028,Escuela Especial Abecedario,-70.664832,-33.454756
+2029,Liceo Polivalente A-28 Emilia Toro De Balmaceda,-70.679459,-33.441069
+2030,Escuela Particular Divina Gabriela,-70.676341,-33.499231
+2031,Colegio Amapolas,-70.579526,-33.440441
+2032,Centro de Capacitación Laboral,-70.660945,-33.454704
+2033,Escuela Llano Subercaseaux,-70.656408,-33.485591
+2034,Escuela Básica Reina de Suecia,-70.755846,-33.473807
+2035,Colegio San Isaac Jogues,-70.720348,-33.361059
+2036,Colegio Santiago Quilicura,-70.719298,-33.361682
+2037,Colegio Juan Luis Undurraga Aninat,-70.758483,-33.365268
+2038,Colegio Novo Horizonte,-70.721558,-33.357888
+2039,Liceo José Domingo Cañas,-70.742459,-33.36542
+2040,Liceo Politécnico Particular Sagrado Corazón,-70.680346,-33.514822
+2041,Liceo Polivalente,-70.682577,-33.513581
+2042,Escuela Básica Santa Adriana,-70.678625,-33.509139
+2043,Escuela Básica Clara Estrella,-70.677338,-33.515941
+2044,Escuela Básica El Mañío,-70.743397,-33.370811
+2045,Escuela Básica Particular Paula Jaraquemada,-70.731533,-33.366468
+2046,Colegio Australian College,-70.739675,-33.354886
+2047,Escuela Especial Kineret,-70.730454,-33.361567
+2048,Weston Academy,-70.72923,-33.362508
+2049,Escuela Básica Acapulco,-70.680016,-33.51989
+2050,Escuela Básica Alicia Ariztía de Silva,-70.683937,-33.520003
+2051,Escuela Básica República de Filipinas,-70.688671,-33.523129
+2052,Colegio Polivalente Gerónimo de Alderete,-70.759505,-33.458193
+2053,Colegio de los Sagrados Corazones Providencia,-70.594671,-33.445034
+2054,Colegio Mirasol,-70.664321,-33.460842
+2055,Escuela Básica Amor de Dios,-70.686501,-33.479247
+2056,Centro Educacional Alberto Hurtado,-70.693127,-33.447388
+2057,Liceo Municipal Francisco Infante Abbot,-70.691711,-33.412202
+2058,Escuela Básica Camilo Mori,-70.666856,-33.4247
+2059,Escuela Básica Saint Rodric College,-70.725238,-33.506029
+2060,Colegio Adventista La Cisterna,-70.668074,-33.536805
+2061,Escuela Especial Pontifice Juan Pablo Ii,-70.575548,-33.471801
+2062,Colegio Polivalente Jesus Servidor,-70.576523,-33.474017
+2063,Escuela Básica San José de Peñalolén,-70.586676,-33.503289
+2064,Escuela Alianza,-70.762254,-33.41491
+2065,Escuela Particular San Vicente Ferrer,-70.744449,-33.413925
+2066,Colegio Greenland School,-70.724008,-33.457603
+2067,Escuela Risopatrón,-70.688316,-33.490241
+2068,Escuela Claudio Arrau León,-70.680742,-33.571413
+2069,Colegio Santa Bárbara,-70.724717,-33.369737
+2070,Colegio Crisol La Florida,-70.582766,-33.565029
+2071,Escuela León Humberto Valenzuela,-70.765264,-33.497764
+2072,Escuela Básica Escritor Pablo Neruda,-70.729,-33.369847
+2073,Escuela Básica Haydn de La Florida,-70.58484,-33.516922
+2074,Escuela Rafael Sotomayor Baeza,-70.580671,-33.517105
+2075,Escuela Especial Bella Esperanza,-70.73477,-33.36749
+2076,Escuela Particular Rubén Darío,-70.756964,-33.518642
+2077,Escuela Ejército Libertador de Cerrillos,-70.722724,-33.489019
+2078,Escuela de Lenguaje Comunícate,-70.762306,-33.509274
+2079,Colegio Ellen College,-70.766804,-33.504066
+2080,Colegio El Redentor,-70.764548,-33.502992
+2081,Escuela Profesora Gladys Valenzuela,-70.72653,-33.447542
+2082,Escuela Básica Padre Esteban Gumucio Vives,-70.625176,-33.520454
+2083,Escuela Diferencial Santa Teresita de Los Andes,-70.626646,-33.519883
+2084,Escuela Diferencial Quillahue,-70.728442,-33.449785
+2085,Escuela Poeta Vicente Huidobro,-70.735453,-33.450787
+2086,Liceo Doctor Alejandro del Río,-70.62109,-33.516461
+2087,Escuela Básica Humberto ValenzueLa Garcia,-70.691925,-33.471949
+2088,Colegio San Alberto,-70.692226,-33.470852
+2089,Colegio Adultos Alfred Nobel,-70.776473,-33.502414
+2090,Escuela Básica Bilingüe República del Paraguay,-70.646995,-33.426237
+2091,Liceo Industrial y de Minas Ignacio Domeyco,-70.648593,-33.426059
+2092,Colegio Rafael Sanhueza Lizardi,-70.644668,-33.428008
+2093,Colegio Henry Fayol,-70.592636,-33.450621
+2094,Betterland School,-70.502533,-33.364757
+2095,Colegio Betterland School,-70.497333,-33.363891
+2096,Escuela Leonardo da Vinci,-70.743824,-33.42772
+2097,Escuela Sargento Candelaria,-70.741745,-33.425183
+2098,Escuela General René Escauriaza,-70.748915,-33.425521
+2099,Colegio Particular La Unión,-70.75759,-33.42919
+2100,Liceo Politécnico Galvarino N°3,-70.651716,-33.541061
+2101,Escuela Sargento 2do Daniel Rebolledo,-70.650792,-33.392343
+2102,Centro Educacional José Miguel Carrera,-70.65665,-33.383732
+2103,Escuela Valle del Inca,-70.666841,-33.389315
+2104,Liceo Alberto Blest Gana,-70.668536,-33.399344
+2105,Escuela Atenea,-70.669186,-33.399402
+2106,Escuela Particular Nuestra Señora De Guadalupe,-70.636104,-33.3982
+2107,Escuela Araucarias de Chile,-70.660103,-33.379794
+2108,D-115 Escuela José Alejandro Bernales,-70.677383,-33.37136
+2109,Liceo Municipal Almirante Galvarino Riveros,-70.68205,-33.372757
+2110,Colegio Cristóbal Colón,-70.680054,-33.375748
+2111,Colegio Cristiano El Sembrador,-70.680975,-33.375451
+2112,Escuela Liceo Madre Vicencia,-70.709511,-33.460038
+2113,Escuela Básica Pacto Andino,-70.709207,-33.463126
+2114,Centro Educacional Municipal Dr. Amador Neghme Rodríguez,-70.721049,-33.471683
+2115,Escuela Colegio Politécnico Hernando de Magallanes,-70.712664,-33.469376
+2116,Colegio Lo Errázuriz,-70.727628,-33.474304
+2117,Colegio El Prado,-70.73322,-33.465119
+2118,Liceo Industrial de la Construcción Víctor Bezanilla Salinas,-70.673606,-33.46888
+2119,Escuela Básica Fernando Alessandri Rodríguez,-70.653428,-33.456406
+2120,Colegio Corazón de María,-70.65714,-33.497951
+2121,Escuela Villa San Miguel,-70.663043,-33.498046
+2122,Escuela Básica Karelmapu,-70.644069,-33.545604
+2123,Liceo San Francisco,-70.63456,-33.544137
+2124,Liceo Villa La Pintana,-70.635198,-33.61519
+2125,Escuela Básica San Javier,-70.631141,-33.614478
+2126,Escuela Basica Misionero de Agostini,-70.629142,-33.626305
+2127,Colegio San Martín de Porres de La Pintana,-70.631954,-33.625121
+2128,Escuela Básica San Marcelo,-70.633175,-33.622018
+2129,Colegio Polivalente Humboldt,-70.628606,-33.622155
+2130,Colegio Australia de La Pintana,-70.628151,-33.618777
+2131,Escuela Likanray,-70.627366,-33.6122
+2132,Talleres Prevocacionales San Francisco,-70.632643,-33.612504
+2133,Colegio Polivalente Ingles Los Duraznos,-70.637283,-33.61297
+2134,Colegio Esjelavi,-70.643246,-33.613414
+2135,Escuela Básica y Especial Francés de La Pintana,-70.637893,-33.617933
+2136,Colegio San Martin De Porres De La Pin,-70.631791,-33.624027
+2137,Escuela Básica Arnold Gessell II,-70.630405,-33.592035
+2138,Escuela Especial Tiempo Nuevo,-70.631936,-33.589418
+2139,Centro Educacional Santa Rosa del Sur,-70.627661,-33.584581
+2140,Colegio Iberoamericano La Pintana,-70.627145,-33.582749
+2141,Escuela Básica Miguel Ángel,-70.625927,-33.587889
+2142,Colegio Alto Gabriela,-70.616083,-33.583264
+2143,Colegio Santa Sofia,-70.614784,-33.58309
+2144,Escuela Básica Juan De Dios Aldea,-70.61271,-33.586578
+2145,Escuela Básica y Especial Lautraru,-70.619542,-33.587325
+2146,Escuela Básica Particular Hueñecito,-70.649589,-33.589023
+2147,Escuela Básica la Cantera de Mapuhue,-70.646873,-33.590755
+2148,Escuela Especial Particular Las Rosas,-70.625083,-33.582228
+2149,Liceo Andrés Bello,-70.592895,-33.563567
+2150,Escuela Básica María Elena,-70.5928,-33.564373
+2151,Escuela Óscar Castro,-70.596929,-33.560828
+2152,Escuela Básica Bernardo O'Higgins,-70.695275,-33.510251
+2153,Colegio Grace School,-70.686686,-33.501908
+2154,Escuela Hernán Olguín Maybee,-70.696566,-33.522006
+2155,Colegio Politécnico Avenida Independencia,-70.658198,-33.409463
+2156,Escuela Municipal Hermana María Goretti,-70.637766,-33.389204
+2157,Escuela Horacio Johnson Gana,-70.667185,-33.375981
+2158,Escuela Básica Likan-Antai,-70.664079,-33.375488
+2159,Escuela Domingo Santa María González,-70.710869,-33.404578
+2160,Escuela Básica Isabel Le Brun,-70.712093,-33.404724
+2161,"Escuela Particular N° 26 ""Primitiva Echeverría""",-70.707575,-33.40304
+2162,Escuela Particular San Fidel,-70.706008,-33.403348
+2163,Colegio Polivalente Santa María de la Providencia,-70.689937,-33.41172
+2164,Escuela General Manuel Bulnes Prieto,-70.685238,-33.41638
+2165,Liceo Industrial Benjamín Dávila Larraín,-70.700161,-33.40432
+2166,Escuela Capitán José Luis Araneda,-70.723222,-33.405553
+2167,Escuela Especial Voces Ii,-70.722437,-33.406069
+2168,Escuela Particular San Genaro,-70.719563,-33.404592
+2169,Escuela Padre Gustavo Le Paige,-70.728536,-33.411034
+2170,Escuela Básica Los Acacios,-70.691541,-33.406974
+2171,Instituto Nacional José Miguel Carrera,-70.650737,-33.445359
+2172,Colegio Politécnico María Griselda Valle,-70.664927,-33.573992
+2173,Colegio El Almendro,-70.663092,-33.576416
+2174,Colegio Jorge Alessandri Rodríguez,-70.738146,-33.408934
+2175,Escuela Especial Matices,-70.565492,-33.443589
+2176,Escuela Básica Villa Santa Elena,-70.667211,-33.564919
+2177,Escuela Básica Cristiano Bethel Ii,-70.67127,-33.568635
+2178,Escuela Marcial Martínez de Ferrari,-70.686749,-33.571024
+2179,Colegio de Adultos Pulmahue,-70.656442,-33.438586
+2180,Liceo de Adultos INSIEME,-70.659019,-33.444586
+2181,Escuela Irene Frei de Cid,-70.643681,-33.467905
+2182,Escuela Rebeca Matte Bello,-70.730632,-33.404064
+2183,Escuela Centro Educacional Integral de Adultos,-70.728327,-33.444259
+2184,Life Support,-70.564518,-33.409031
+2185,Escuela Valle de la Luna,-70.744094,-33.367427
+2186,Colegio Polivalente San José de Renca,-70.720373,-33.400822
+2187,Escuela Básica Monserrat Robert De Garcia,-70.7367,-33.405084
+2188,Escuela Básica Tall. Prevocac. Padre Hurtado,-70.743986,-33.405486
+2189,Escuela Básica Lo Velásquez,-70.744432,-33.405384
+2190,Centro Educacional Goyenechea,-70.737325,-33.406438
+2191,Colegio El Bosque de Renca,-70.741994,-33.404303
+2192,Liceo Thomas Alva Edison,-70.701444,-33.399071
+2193,Escuela General Alejandro Gorostiaga,-70.696424,-33.392855
+2194,Escuela Básica Corbeta Esmeralda,-70.690382,-33.40812
+2195,Colegio Santa Rosa,-70.649648,-33.493902
+2196,Liceo Betzabé Hormazábal de Alarcón,-70.656424,-33.490268
+2197,Instituto Reg. De Educ. Adultos,-70.652489,-33.485501
+2198,Centro Educacional Provincia De ÑUble,-70.63629,-33.478427
+2199,Escuela Especial Voces,-70.779228,-33.488032
+2200,Escuela de Párvulos Tía Lorena,-70.775198,-33.4911
+2201,Escuela Técnica Santa Rosa,-70.654187,-33.534731
+2202,Liceo Polivalente Francisco Frias Valenz,-70.63516,-33.524378
+2203,Escuela Básica Particular Deutschland,-70.643827,-33.517943
+2204,Colegio Municipal Próceres de Chile,-70.613941,-33.526906
+2205,Centro Educacional Municipal San Ramón,-70.644781,-33.549748
+2206,Escuela Básica Aliven,-70.644991,-33.550769
+2207,Centro Educacional Russeau,-70.763075,-33.486151
+2208,Escuela Básica Cornelia Olivares,-70.656394,-33.423198
+2209,Escuela Particular Guillermo Matta,-70.643497,-33.461755
+2210,Escuela Basica Particular Los Husares,-70.609622,-33.493009
+2211,Escuela Particular Manuel Antonio Matta,-70.619869,-33.456522
+2212,Escuela de Lenguaje Plaza Sesamo,-70.766387,-33.489227
+2213,República de Guatemala,-70.749318,-33.497528
+2214,Colegio Neruda,-70.6581,-33.579959
+2215,Escuela Especial Melillán,-70.730452,-33.369704
+2216,Escuela Básica María Luisa Sepúlveda,-70.753999,-33.365891
+2217,Escuela Especial Alegría De Niños,-70.659021,-33.584308
+2218,Escuela Particular Puerto Navarino,-70.657539,-33.578279
+2219,Escuela Capitán Ávalos,-70.656409,-33.576116
+2220,Escuela Profesor Manuel Guerrero Ceballos,-70.752913,-33.413864
+2221,Colegio Polivalente Saint Orland Nº4,-70.757243,-33.416516
+2222,Complejo Educacional Cerro Navia,-70.725083,-33.4147
+2223,Escuela República de Italia,-70.73435,-33.426504
+2224,Escuela Herminda de la Victoria,-70.737669,-33.424465
+2225,Escuela Básica Particular Centro Educacional San Pablo,-70.734525,-33.424791
+2226,Colegio Particular San Félix,-70.750454,-33.500049
+2227,Escuela Doctor Treviso Girardi Tonelli,-70.72893,-33.420406
+2228,Colegio Novo Mundo,-70.721946,-33.362773
+2229,Escuela de Párvulos Cemar,-70.794843,-33.508399
+2230,Colegio San Ignacio,-70.656044,-33.447498
+2231,Escuela Especial Particular Santiago Sur,-70.670964,-33.505922
+2232,"Escuela The Children""s World",-70.673581,-33.504165
+2233,Escuela Ciudad de Barcelona,-70.690658,-33.497127
+2234,Escuela Gil de Castro,-70.718314,-33.412308
+2235,Colegio Alonso de Córdoba,-70.758964,-33.406237
+2236,Escuela Básica Capitán Pastene Anexo,-70.608995,-33.569209
+2237,Escuela Básica Chillán,-70.584151,-33.562877
+2238,Colegio Polivalente San Sebastián de La Florida,-70.578706,-33.559262
+2239,Escuela Básica La Araucanía,-70.616144,-33.534913
+2240,Escuela Básica Reina Guillermina de Holanda,-70.616185,-33.534507
+2241,Saint Charles College La Florida,-70.598585,-33.534985
+2242,Cambridge School,-70.617149,-33.429937
+2243,Colegio Nova,-70.584051,-33.549689
+2244,Escuela Básica Guardiamarina Ernesto Riquelme,-70.581616,-33.54867
+2245,Colegio Ciudad De Frankfort,-70.622625,-33.489251
+2246,Fundación San Nectario,-70.619511,-33.469877
+2247,Escuela Básica Provincia de Chiloé,-70.671126,-33.470998
+2248,Liceo Municipal San Joaquin,-70.62676,-33.493417
+2249,Escuela Basica Julio Montt Salamanca,-70.597873,-33.493982
+2250,Escuela Básica Centro Educacional Millantu,-70.583639,-33.474441
+2251,Centro Politécnico Particular de Ñuñoa,-70.584737,-33.471739
+2252,Colegio Benjamín Claro Velasco,-70.582689,-33.465499
+2253,Escuela Básica Santa María de Peñalolén,-70.572155,-33.48059
+2254,Escuela Básica Divino Maestro,-70.767655,-33.41659
+2255,Escuela Básica Federico Acevedo Salazar,-70.754618,-33.420842
+2256,Liceo Polivalente Los Héroes de La Concepción,-70.751808,-33.419125
+2257,Escuela Millahue,-70.743964,-33.419076
+2258,Escuela Particular La Frontera,-70.747873,-33.42379
+2259,CREE Cerro Navia,-70.756286,-33.4234
+2260,Escuela Particular Horizonte,-70.745612,-33.417094
+2261,Escuela Especial Patagonia,-70.735377,-33.420477
+2262,Escuela Provincia de Arauco,-70.720031,-33.423482
+2263,Escuela Básica Abate Molina,-70.709046,-33.431293
+2264,Liceo Comercial Molina Lavín,-70.708864,-33.430206
+2265,Escuela Angelmó,-70.714576,-33.428626
+2266,Liceo Polivalente San José de la Preciosa Sangre,-70.716929,-33.429005
+2267,Escuela Membrillar,-70.719279,-33.431555
+2268,Escuela Particular Presidente Abraham Lincoln,-70.717712,-33.429924
+2269,Complejo Educacional Pedro Prado,-70.728557,-33.443469
+2270,Escuela Básica Víctor Cuccuini,-70.634947,-33.402524
+2271,Liceo Arturo Pérez Canto,-70.629529,-33.401892
+2272,Colegio Coreano En Chile,-70.636692,-33.402388
+2273,Escuela Puerto Rico,-70.640045,-33.398386
+2274,Escuela Básica Particular Nueva Aurora de Chile,-70.645757,-33.396765
+2275,Escuela Especial Girasol de Recoleta,-70.632533,-33.411103
+2276,Escuela Especial Mahiudanche,-70.632763,-33.411665
+2277,Escuela Marta Colvin,-70.624119,-33.40642
+2278,Escuela Básica Francisco Bilbao,-70.629466,-33.404226
+2279,Colegio Santa Teresa de Jesús de Los Andes,-70.631385,-33.36369
+2280,Escuela Adelaida La Fetra,-70.634385,-33.366658
+2281,Colegio José Abelardo Núñez,-70.640978,-33.373764
+2282,Escuela Básica Carlos Prats González,-70.636928,-33.367924
+2283,Centro Educacional de Huechuraba,-70.633918,-33.374198
+2284,Liceo Bicentenario de Excelencia,-70.727735,-33.417977
+2285,Escuela Especial Artesanos de la Vida,-70.744619,-33.411028
+2286,Escuela Básica Jorge Alessandri Rodríguez,-70.734002,-33.408627
+2287,Colegio Sochides Renca,-70.725466,-33.400186
+2288,Escuela Particular Helénico,-70.722044,-33.398264
+2289,Escuela Particular José Bernardo Suárez,-70.716886,-33.400372
+2290,Escuela Particular Colegio Balmaceda De Renca,-70.71789,-33.402153
+2291,Instituto Cumbre de Cóndores,-70.702563,-33.404237
+2292,Colegio Corazón de Jesús de Renca,-70.704142,-33.401082
+2293,Escuela Platón,-70.70438,-33.411578
+2294,Colegio Particular Charles Darwin,-70.69296,-33.408135
+2295,Escuela Particular Villa Lourdes,-70.736277,-33.4509
+2296,Colegio Alicurá,-70.560031,-33.4685
+2297,Colegio San Rafael Arcángel,-70.574306,-33.436554
+2298,Colegio Trewhela's English School,-70.597168,-33.422352
+2299,Escuela de Párvulos Chipy,-70.566074,-33.450031
+2300,Escuela Particular Colegio Chileno,-70.732094,-33.430755
+2301,Escuela Básica la Ciudad Educativa,-70.762235,-33.440892
+2302,Escuela de Párvulos N°1168 Pinocho,-70.735692,-33.444091
+2303,Escuela Especial Particular Esperanza,-70.706027,-33.405051
+2304,Escuela Camilo Henríquez,-70.678327,-33.388854
+2305,Escuela Particular Hermanos Matte,-70.649947,-33.475165
+2306,Colegio Santa Isabel,-70.63828,-33.467807
+2307,Colegio Particular Nuestra Sra Del Huerto,-70.62534,-33.472371
+2308,Colegio Carmen Arriarán Obra Don Orione,-70.605466,-33.46408
+2309,Escuela Básica Japón,-70.701268,-33.473838
+2310,Escuela Básica Estado de Palestina,-70.701595,-33.473969
+2311,Liceo Ruiz Tagle,-70.694513,-33.463952
+2312,Colegio Guillermo Zañartu Irigoyen,-70.618104,-33.463331
+2313,Centro Educacional Catolico Didascalio Sta Maria,-70.62567,-33.59801
+2314,Liceo Los Presidentes,-70.563371,-33.484392
+2315,Colegio Monteverde Anexo,-70.551483,-33.472328
+2316,Escuela Básica República De Francia,-70.710767,-33.47584
+2317,Colegio Polivalente Francisco Ramirez,-70.63708,-33.525641
+2318,Escuela Basica Anida,-70.566122,-33.517723
+2319,Escuela Basica Los Cerezos,-70.55402,-33.512613
+2320,Escuela Básica San Felipe Neri,-70.641633,-33.417436
+2321,Escuela Básica Mary and Georges School,-70.639611,-33.416943
+2322,Escuela de Lenguaje Adonay,-70.770645,-33.524613
+2323,Escuela Territorio Antártico,-70.662284,-33.507347
+2324,Colegio Elena Bettini,-70.672399,-33.402166
+2325,Centro Educacional Ernesto Yañez Rivera,-70.685943,-33.359532
+2326,Colegio Particular Francisco Bilbao,-70.635043,-33.407662
+2327,Escuela Luis Galdames,-70.673317,-33.406435
+2328,Escuela Arturo Toro Amor,-70.671034,-33.418015
+2329,Escuela Juana Atala de Hirmas,-70.676604,-33.422104
+2330,Hellen's College,-70.673984,-33.390595
+2331,Escuela Básica El Arrayán de Maipú,-70.737044,-33.480566
+2332,Colegio San Andrés Maipú,-70.737956,-33.487876
+2333,Escuela Pablo De Rokha,-70.650825,-33.580325
+2334,Liceo Industrial De Electrotécnia Ramon Barros,-70.658323,-33.521445
+2335,John Andrews Adventist Academy,-70.530654,-33.451297
+2336,Escuela Particular José Antonio Lecaros,-70.698655,-33.463938
+2337,Escuela Básica Carlos Condell de la Haza,-70.700785,-33.461494
+2338,Escuela Particular Villa España,-70.699516,-33.462024
+2339,Escuela Básica Arnaldo Falabella,-70.692479,-33.458558
+2340,Escuela Particular Sagrada Familia,-70.697133,-33.447182
+2341,Liceo Alberto Hurtado,-70.697908,-33.447133
+2342,Escuela Frings College,-70.711905,-33.451374
+2343,Colegio Marquel,-70.701824,-33.446709
+2344,Liceo Guillermo Labarca Hubertson,-70.698887,-33.440868
+2345,Escuela República de la India,-70.698268,-33.44088
+2346,Liceo Industrial Vicente Pérez Rosales,-70.698494,-33.439834
+2347,Escuela De Lenguaje SanTA TERESA,-70.722822,-33.43858
+2348,Escuela Charles School-Diurna,-70.729914,-33.433239
+2349,Colegio San Francisco de Asís de Belén,-70.632293,-33.451099
+2350,Escuela de Lenguaje Arbol de Colores,-70.612081,-33.594551
+2351,Escuela Básica Presidente Salvador Allende,-70.666024,-33.577381
+2352,Escuela Básica N°1343 CEDEL Integración,-70.649723,-33.579023
+2353,Colegio Arturo Matte Larraín,-70.650329,-33.553076
+2354,Escuela Basica San Marcelo Anexo,-70.631797,-33.548712
+2355,Centro Educacional de Adultos,-70.741892,-33.418337
+2356,Liceo de Adultos Jorge Alessandri Rodríguez,-70.646299,-33.425308
+2357,Colegio Nova Terra,-70.574127,-33.560636
+2358,Escuela Particular María Medianera,-70.686188,-33.578307
+2359,Colegio Santa Barbara College,-70.663427,-33.575034
+2360,Centro Educacional Poeta Eusebio Lillo,-70.69336,-33.377757
+2361,Colegio San Andrés Maipú El Bosque,-70.793828,-33.546676
+2362,Colegio San Francisco de Sales,-70.790866,-33.548742
+2363,Colegio San Juan Diego De Guadalupe,-70.796787,-33.512028
+2364,Colegio Escuela José Manso de Velasco,-70.772887,-33.519456
+2365,Colegio Polivalente Santa Cecilia De Ma,-70.771115,-33.521642
+2366,Colegio Rosita Sánchez,-70.772018,-33.526631
+2367,Escuela Presidente Germán Riesco Errázuriz,-70.758735,-33.52727
+2368,Colegio Los Conquistadores,-70.726131,-33.508949
+2369,Liceo Fray Luis Beltran,-70.68423,-33.546527
+2370,Liceo Teniente Francisco Mery Aguirre,-70.695851,-33.534005
+2371,Colegio Hermanos Carrera de Chile,-70.763373,-33.503983
+2372,Escuela Especial renacer,-70.769732,-33.551699
+2373,Escuela Especial Las Violetas,-70.70523,-33.450537
+2374,Colegio San Antonio,-70.669268,-33.437924
+2375,Colegio Nuestra Señora de Andacollo,-70.669801,-33.431705
+2376,Escuela Jaime Gómez García,-70.719285,-33.442614
+2377,Escuela Básica Estados Unidos,-70.710306,-33.44519
+2378,Escuela Básica Babilonia,-70.719596,-33.448518
+2379,Escuela Poeta Pablo Neruda,-70.714786,-33.454429
+2380,Colegio Adventista Santiago Poniente,-70.711093,-33.451519
+2381,Colegio ICEl para Adultos,-70.671948,-33.443435
+2382,Sala Cuna y Jardín Infantil El Trebol,-70.507351,-33.358138
+2383,Colegio Pestalozzi,-70.620416,-33.505236
+2384,Liceo Santa María Eufrasia Escuela Cárcel,-70.617424,-33.501837
+2385,Colegio de Los Sagrados Corazones Alameda,-70.664194,-33.448476
+2386,Colegio Lorenzo Sazie,-70.664245,-33.449626
+2387,Instituto de la Sordera,-70.620425,-33.491604
+2388,Liceo Gabriela Mistral,-70.656265,-33.415947
+2389,Colegio Terra Australis,-70.773359,-33.433175
+2390,Colegio Ozanam,-70.676016,-33.428651
+2391,Liceo San Pedro Poveda,-70.761125,-33.495648
+2392,Colegio Alberto Pérez,-70.759258,-33.499112
+2393,Escuela Básica David Matarasso Nº2,-70.662203,-33.432835
+2394,El Alfarero,-70.776847,-33.53098
+2395,Liceo Industrial Domingo Matte Pérez,-70.754156,-33.51649
+2396,Escuela Especial de Lenguaje Los Tres Reyes Magos,-70.729409,-33.35414
+2397,Liceo Comercial Instituto Superior De Comercio De Chile,-70.650737,-33.490374
+2398,Escuela de Lenguaje Mater,-70.743226,-33.348088
+2399,Centro de Educación Especial Coocende,-70.54684,-33.420014
+2400,Liceo Santa Maria De Las Condes,-70.531556,-33.425156
+2401,Liceo Juan Pablo Duarte,-70.621285,-33.44616
+2402,Colegio British High,-70.531119,-33.389157
+2403,Colegio Ciudadela Montessori Las Condes,-70.559607,-33.413308
+2404,Escuela Especial Ruca Rayen,-70.529909,-33.452032
+2405,Escuela Básica Yangtse Ex E-230,-70.550108,-33.451727
+2406,Colegio Andares de La Florida,-70.58447,-33.52312
+2407,Colegio Saint Rose School,-70.6364,-33.456326
+2408,Colegio Corazones de Jesús,-70.674869,-33.511555
+2409,Escuela Particular Zoltán Dienes,-70.663574,-33.391643
+2410,Colegio Santa Cecilia de Maipú,-70.765008,-33.495863
+2411,Escuela Básica Inés de Suárez,-70.667616,-33.392744
+2412,Padre Alberto Hurtado,-70.626806,-33.374752
+2413,Instituto Cumbre de Cóndores Poniente,-70.749006,-33.397695
+2414,Liceo Erasmo Escala Arriagada,-70.56464,-33.466444
+2415,Centro Educacional Fundación Paula Jaraquemada Alquizar,-70.535788,-33.473865
+2416,Escuela Básica Francisco Varela,-70.524223,-33.468067
+2417,Colegio Internacional SEK Austral,-70.522007,-33.468149
+2418,Colegio Polivalente York,-70.573382,-33.465815
+2419,Colegio Puelmapu,-70.545518,-33.470432
+2420,Colegio Doctor Willis Hoover Kirk,-70.55772,-33.466015
+2421,Escuela Básica Mary Anne School,-70.728361,-33.369447
+2422,Colegio Polivalente Santa María,-70.735396,-33.370055
+2423,Colegio María Auxiliadora de Santiago,-70.64382,-33.45901
+2424,Colegio Alcántara Peñalolén,-70.54025,-33.477266
+2425,Escuela Básica y Especial Oscarito y sus Amigos,-70.629085,-33.589674
+2426,Escuela Presidente Eduardo Frei Montalva,-70.581066,-33.459482
+2427,Liceo Froilán Yáñez de la Barra,-70.667494,-33.540049
+2428,Escuela Particular República Alemania Federal,-70.666964,-33.538894
+2429,Instituto Comercial Particular La Cisterna,-70.668355,-33.539593
+2430,Escuela Básica Paicaví Nº 2,-70.601442,-33.553182
+2431,Escuela Las Lilas,-70.574347,-33.561518
+2432,Escuela Básica Licarito,-70.594644,-33.547419
+2433,Colegio Santiago,-70.597799,-33.550891
+2434,Escuela Básica Capitán Pastene,-70.60463,-33.554378
+2435,Colegio San Diego,-70.679806,-33.384153
+2436,Colegio Pierre Teilhard de Chadin,-70.585068,-33.531224
+2437,Colegio Antilhué,-70.584251,-33.524659
+2438,Emmanuel High School,-70.583711,-33.526696
+2439,Colegio New Litlle College,-70.591161,-33.534143
+2440,Escuela Elsa Santibáñez,-70.575186,-33.533112
+2441,Centro Politécnico Carlos Condell,-70.661293,-33.544053
+2442,Colegio Santa Cecilia de La Florida,-70.609506,-33.514231
+2443,Escuela Benjamín Vicuña Mackenna,-70.632389,-33.449872
+2444,Escuela Especial Aurora,-70.585216,-33.516924
+2445,America British School,-70.568895,-33.521024
+2446,Colegio Patrona Nuestra Señora de Lourdes,-70.568713,-33.520182
+2447,Escuela Básica de Adultos San Valentin,-70.579468,-33.511104
+2448,Colegio Rocket adultos de La Florida,-70.575998,-33.513412
+2449,Colegio Politécnico Los Héroes,-70.575956,-33.512975
+2450,Liceo Nuevo Amanecer,-70.566662,-33.513804
+2451,Escuela Basica Santa Irene,-70.566195,-33.520731
+2452,Colegio Manantial de La Florida,-70.558865,-33.521143
+2453,Colegio Wexford College Nº 2,-70.626187,-33.440732
+2454,Escuela Especial Santa Javiera,-70.775821,-33.511803
+2455,Escuela Básica Rayito de Luz de Quilicura,-70.73671,-33.368365
+2456,Liceo Paula Jaraquemada de Quilicura,-70.73573,-33.368069
+2457,Green Forest College,-70.588733,-33.450901
+2458,Escuela Poetas de Chile,-70.65987,-33.480536
+2459,Jardín Infantil Pequeño Aymara,-70.679753,-33.488076
+2460,Escuela Básica Particular Mary Anne School,-70.682107,-33.382868
+2461,Liceo Doctor Juan Verdaguer Planas,-70.638683,-33.43081
+2462,Colegio Jacarandá,-70.739094,-33.404
+2463,Colegio Lo Boza,-70.739408,-33.403487
+2464,Escuela Especial Celqui,-70.715506,-33.367524
+2465,Anglo American School,-70.481921,-33.355399
+2466,Escuela Básica Presbiteriana El Salvador,-70.621122,-33.537215
+2467,Escuela Básica Poeta Neruda,-70.630615,-33.513365
+2468,Centro Educacional Mirador,-70.640871,-33.519086
+2469,Colegio Santa Isabel de Hungría,-70.665889,-33.531727
+2470,Liceo Lenka Franulic,-70.572346,-33.449666
+2471,Colegio Adventista La Florida,-70.576403,-33.536499
+2472,Liceo Reino De Dinamarca,-70.827755,-33.508655
+2473,Escuela Básica Instituto Ramón Freire,-70.756853,-33.524378
+2474,Liceo Comercial B-73,-70.702105,-33.46427
+2475,Escuela Básica República de Colombia,-70.674134,-33.45421
+2476,Colegio Franciscano María Reina,-70.683304,-33.45619
+2477,Escuela Lo Franco,-70.701013,-33.421578
+2478,Colegio Politécnico Santa Ana,-70.687768,-33.437635
+2479,Escuela Especial Los Copihues N°4,-70.638534,-33.488257
+2480,Colegio Polivalente Santa María,-70.734869,-33.36918
+2481,Complejo Educacional Joaquín Edwards Bello,-70.600754,-33.493643
+2482,Colegio Polivalente Rocket College,-70.588314,-33.481213
+2483,Colegio Florence Nightingale (Escuela Particular nº 520),-70.599681,-33.477403
+2484,Escuela Especial Santa Juliana,-70.653168,-33.405981
+2485,Escuela Patrocinio El Sembrador N°2,-70.672685,-33.396384
+2486,Saint Paul Montessori School,-70.58809,-33.41944
