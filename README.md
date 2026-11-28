@@ -25,7 +25,7 @@ Todas las capas vectoriales están en EPSG:4326.
 | `sentinel2_vina_antes.tif` | Viña del Mar y Quilpué, 2024-01-18 | EPSG:32719 |
 | `sentinel2_vina_despues.tif` | La misma zona, 2024-02-12, después del incendio de febrero de 2024 | EPSG:32719 |
 
-En las imágenes Sentinel-2, la reflectancia es `valor × 0,0001 − 0,1` (bandas 1 a 6); la banda 7 es la clasificación de la escena (SCL).
+En las imágenes Sentinel-2, la reflectancia es `valor × 0,0001` (bandas 1 a 6); la banda 7 es la clasificación de la escena (SCL). El catálogo de origen declara un desplazamiento de −0,1, pero estos valores ya vienen corregidos (comprobado con la vegetación y el agua).
 
 ## Origen y licencia
 
